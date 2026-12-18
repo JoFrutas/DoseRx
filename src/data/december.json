@@ -2492,9 +2492,9 @@
   },
   {
     "id": "vitamina-e",
-    "url": "https://www.medicines.org.uk/emc/product/3734/smpc",
+    "url": "https://mhraproductsprod.blob.core.windows.net/docs-20200224/e7a6f2d8945895ce5b796e3094d8df37d4cf7561#page=1",
     "title": "Vitamin E Suspension 100 mg/mL (dl-alpha-tocopheryl acetate) · SmPC §§4.1–4.6",
-    "source": "UK SmPC · eMC 3734",
+    "source": "MHRA · UK SmPC",
     "route": "Oral",
     "indication": [
       "Correção de défice de vitamina E por malabsorção na fibrose quística do adulto.",
@@ -2512,9 +2512,9 @@
       "La ficha técnica no define ajuste específico en insuficiencia renal."
     ],
     "hepatic": [
-      "Sem ajuste hepático definido. Na colestase com colestiramina, vigiar níveis de vitamina E.",
-      "No hepatic adjustment specified. In cholestasis with colestyramine monitor vitamin E levels.",
-      "Sin ajuste hepático definido. En colestasis con colestiramina vigilar niveles de vitamina E."
+      "O RCM consultado não especifica ajuste hepático nesta indicação.",
+      "The cited SmPC specifies no hepatic adjustment for this indication.",
+      "La ficha técnica consultada no especifica ajuste hepático en esta indicación."
     ],
     "monitoring": [
       "Medir vitamina E periodicamente. Avaliar tempo de protrombina e INR na deficiência de vitamina K ou com anticoagulantes.",
@@ -2522,14 +2522,14 @@
       "Medir vitamina E periódicamente. Vigilar tiempo de protrombina e INR en déficit de vitamina K o con anticoagulantes."
     ],
     "contraindication": [
-      "Evitar na intolerância hereditária à frutose, malabsorção de glicose-galactose ou deficiência de sacarase-isomaltase.",
-      "Avoid in hereditary fructose intolerance, glucose-galactose malabsorption or sucrase-isomaltase deficiency.",
-      "Evitar en intolerancia hereditaria a la fructosa, malabsorción de glucosa-galactosa o déficit de sacarasa-isomaltasa."
+      "Hipersensibilidade à vitamina E, intolerância hereditária à frutose, malabsorção de glicose-galactose ou deficiência de sacarase-isomaltase.",
+      "Vitamin E hypersensitivity, hereditary fructose intolerance, glucose-galactose malabsorption or sucrase-isomaltase deficiency.",
+      "Hipersensibilidad a la vitamina E, intolerancia hereditaria a la fructosa, malabsorción de glucosa-galactosa o déficit de sacarasa-isomaltasa."
     ],
     "interaction": [
-      "Risco hemorrágico acrescido com anticoagulantes. A colestiramina pode reduzir a absorção.",
-      "Increased bleeding risk with anticoagulants. Colestyramine may reduce absorption.",
-      "Mayor riesgo hemorrágico con anticoagulantes. La colestiramina puede reducir la absorción."
+      "Risco de hemorragia com anticoagulantes. Com estrogénios foi descrito um possível aumento do risco de trombose, ainda não confirmado.",
+      "Risk of bleeding with anticoagulants. A possible increase in thrombosis risk with oestrogens has been reported but is unconfirmed.",
+      "Riesgo de hemorragia con anticoagulantes. Con estrógenos se ha descrito un posible aumento no confirmado del riesgo de trombosis."
     ],
     "note": [
       "Evitar esta apresentação na gravidez e amamentação. Não extrapolar para outros défices ou formulações.",

@@ -31,7 +31,6 @@ const supportingSources:Record<string,[string,string]> = {
   'concentrado-eritrocitario':['Lifeblood · Administration','https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/administration-blood-components'],
   'ritonavir':['EMA · Prezista','https://www.ema.europa.eu/en/documents/product-information/prezista-epar-product-information_en.pdf#page=3'],
   'etanol-intravenoso':['OPAS · Metanol (PT)','https://www.paho.org/sites/default/files/2025-10/2025-out-07-phe-alerta-intoxicacao-metanol-pt-final.pdf#page=4'],
-  'vitamina-e':['MHRA · Vitamin E Suspension 100 mg/mL','https://mhraproductsprod.blob.core.windows.net/docs-20200224/e7a6f2d8945895ce5b796e3094d8df37d4cf7561#page=1'],
   'solucao-de-lugol':['JCEM · PMID 41655224','https://pubmed.ncbi.nlm.nih.gov/41655224/'],
   'eflornitina':['WHO · HAT 2024','https://www.who.int/publications/i/item/9789240096035'],
   'nifurtimox':['WHO · HAT 2024','https://www.who.int/publications/i/item/9789240096035'],
