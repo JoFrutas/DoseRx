@@ -46,6 +46,8 @@ const idOverrides = {
 }
 
 const aliases = {
+  'Sulbactam/durlobactam': ['Xacduro'],
+  'Azul de metileno': ['Proveblue','cloreto de metiltionínio','methylene blue'],
   Fluconazol: ['fluconazole'],
   Aciclovir: ['acyclovir'],
   Rocurónio: ['rocuronium'],

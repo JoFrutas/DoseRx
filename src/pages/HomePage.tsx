@@ -1,6 +1,6 @@
 import { CategoryCard } from '../components/CategoryCard'
 import { DrugCard } from '../components/DrugCard'
-import { LogoMark } from '../components/LogoMark'
+import { ReadingList, useReading } from '../components/Reading'
 import { SafetyBanner } from '../components/SafetyBanner'
 import { SearchBar } from '../components/SearchBar'
 import {
@@ -11,7 +11,7 @@ import {
   sourceVerifiedDrugCount,
 } from '../data/drugs'
 import { useI18n } from '../i18n/I18nContext'
-import { searchDrugs } from '../lib/search'
+import { searchDrugs, suggestNames } from '../lib/search'
 import { DoseAvailabilityFilter } from '../components/DoseAvailabilityFilter'
 import { filterByDoseAvailability, type DoseAvailability } from '../lib/doseAvailability'
 
@@ -23,10 +23,13 @@ interface HomePageProps {
 }
 
 export function HomePage({ query, setQuery, availability, setAvailability }: HomePageProps) {
-  const { categories: drugCategories, drugs, ui } = useI18n()
+  const { categories: drugCategories, drugs, ui, language } = useI18n()
   const matches = query.trim() ? searchDrugs(drugs, query, drugCategories) : drugs
-  const results = filterByDoseAvailability(matches, availability)
-  const isSearching = query.trim().length > 0 || availability !== 'all'
+  const { accepts, filter, setFilter } = useReading()
+  const scope = matches.filter(d=>accepts(d))
+  const results = filterByDoseAvailability(scope, availability)
+  const suggestions = matches.length ? [] : suggestNames(filterByDoseAvailability(drugs.filter(d=>accepts(d)),availability), query)
+  const isSearching = query.trim().length > 0 || availability !== 'all' || filter !== 'all'
 
   return (
     <main>
@@ -35,22 +38,24 @@ export function HomePage({ query, setQuery, availability, setAvailability }: Hom
         <div className="hero__glow hero__glow--two" />
         <div className="content-width hero__content">
           <div className="hero__brand">
-            <LogoMark size="large" />
             <div>
               <span className="eyebrow eyebrow--light">{ui.heroEyebrow}</span>
-              <h1>{ui.heroTitleFirst}<br /><em>{ui.heroTitleSecond}</em></h1>
-              <p>{ui.heroDescription}</p>
+              <h1>{ui.heroTitleFirst} <em>{ui.heroTitleSecond}</em></h1>
             </div>
           </div>
           <SearchBar query={query} onQueryChange={setQuery} />
-          <p className="hero__search-hint">
-            {ui.searchHint}
-          </p>
+          <div className="quick-search">
+            {['ceftolozano-tazobactam','norepinephrine','potassium-chloride','vancomicina'].map(id=>{
+              const d=drugs.find(d=>d.id===id)
+              return d && <a key={id} href={'#/drug/'+id}>{id==='potassium-chloride'?'KCl':d.name}</a>
+            })}
+          </div>
         </div>
       </section>
 
       <div className="content-width home-content">
-        <DoseAvailabilityFilter drugs={matches} value={availability} onChange={setAvailability} />
+        <ReadingList matches={matches} visible={results} />
+        <DoseAvailabilityFilter drugs={scope} value={availability} onChange={setAvailability} />
         <SafetyBanner
           compact
           sourceLinkedCount={sourceLinkedDrugCount}
@@ -64,7 +69,7 @@ export function HomePage({ query, setQuery, availability, setAvailability }: Hom
                 <span className="eyebrow">{ui.results}</span>
                 <h2>{results.length} {results.length === 1 ? ui.drugFound : ui.drugsFound}</h2>
               </div>
-              <button className="text-button" type="button" onClick={() => { setQuery(''); setAvailability('all') }}>{ui.viewCategories}</button>
+              <button className="text-button" type="button" onClick={() => { setQuery(''); setAvailability('all'); setFilter('all') }}>{ui.viewCategories}</button>
             </div>
             {results.length > 0 ? (
               <div className="drug-list">
@@ -72,8 +77,12 @@ export function HomePage({ query, setQuery, availability, setAvailability }: Hom
               </div>
             ) : (
               <div className="empty-state">
-                <strong>{ui.noResults} “{query}”</strong>
+                <strong>{ui.noResults} {query && '“'+query+'”'}</strong>
                 <p>{ui.noResultsHint}</p>
+                {suggestions.length>0 && <>
+                  <strong>{{pt:'Nomes semelhantes',en:'Similar names',es:'Nombres similares'}[language??'pt']}</strong>
+                  <div className="rx-actions">{suggestions.map(d=><button key={d.id} type="button" onClick={()=>setQuery(d.name)}>{d.name}</button>)}</div>
+                </>}
               </div>
             )}
           </section>

@@ -12,6 +12,7 @@ interface I18nContextValue {
   drugs: Drug[]
   categories: DrugCategory[]
   loading: boolean
+  languageError: boolean
 }
 
 const I18nContext = createContext<I18nContextValue | null>(null)
@@ -24,18 +25,35 @@ const translationLoaders: Readonly<Record<Exclude<Language, 'pt'>, () => Promise
 }
 
 export function I18nProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguageState] = useState<Language | null>(null)
+  const [language, setLanguageState] = useState<Language | null>(() => {
+    const lang=new URLSearchParams(location.search).get('lang')
+    return lang==='pt'||lang==='es'||lang==='en'?lang:null
+  })
   const [translations, setTranslations] = useState<TranslationMap>({})
-  const [loading, setLoading] = useState(false)
+  const [loading, setLoading] = useState(language==='en'||language==='es')
+  const [languageError,setLanguageError]=useState(false)
 
   const setLanguage = useCallback((nextLanguage: Language) => {
+    if(nextLanguage===language) return
+    setLanguageError(false)
     setTranslations({})
     setLoading(nextLanguage !== 'pt')
     setLanguageState(nextLanguage)
-  }, [])
+  }, [language])
 
   useEffect(() => {
     document.documentElement.lang = language ?? 'pt'
+    if (language && new URLSearchParams(location.search).has('lang')) {
+      const current=new URL(location.href)
+      current.searchParams.set('lang', language)
+      history.replaceState(history.state,'',current)
+      const hub=document.querySelector<HTMLAnchorElement>('#icu-hub-link')
+      if (hub) {
+        const back=new URL(hub.href)
+        back.searchParams.set('lang',language)
+        hub.href=back.href
+      }
+    }
     if (!language || language === 'pt') {
       setTranslations({})
       setLoading(false)
@@ -50,6 +68,8 @@ export function I18nProvider({ children }: { children: ReactNode }) {
       setLoading(false)
     }).catch(() => {
       if (!active) return
+      setLanguageError(true)
+      setLanguageState(null)
       setTranslations({})
       setLoading(false)
     })
@@ -77,8 +97,8 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     ui: uiTranslations[language ?? 'pt'],
     drugs: localizedDrugs,
     categories: localizedCategories,
-    loading,
-  }), [language, localizedCategories, localizedDrugs, loading, setLanguage])
+    loading, languageError,
+  }), [language, localizedCategories, localizedDrugs, loading, languageError, setLanguage])
 
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>
 }

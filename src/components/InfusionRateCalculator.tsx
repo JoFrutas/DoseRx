@@ -1,3 +1,4 @@
+import { usePumpLabels } from './PumpCheck'
 import { useState } from 'react'
 import { calculateDefinedInfusionRate, formatCalculatorNumber as formatNumber, formatCalculatorUnit as formatUnit } from '../lib/calculators'
 import type { EvidenceReference, InfusionRateCalculatorDefinition } from '../types/drug'
@@ -14,17 +15,17 @@ interface InfusionRateCalculatorProps {
 
 export function InfusionRateCalculator({ mode, definition, references }: InfusionRateCalculatorProps) {
   const { ui, language } = useI18n()
+  const labels = usePumpLabels()
   const flow = useCalculatorFlowCopy()
   const formatCalculatorNumber = (value: number) => formatNumber(value, language ?? 'pt')
   const formatCalculatorUnit = (unit: Parameters<typeof formatUnit>[0]) => formatUnit(unit, language ?? 'pt')
-  const [doseRate, setDoseRate] = useState(String(definition.defaultDoseRate))
+  const [doseRate, setDoseRate] = useState('')
   const [weightKg, setWeightKg] = useState('')
-  const [preparationAmount, setPreparationAmount] = useState(
-    definition.preparation.amount > 0 ? String(definition.preparation.amount) : '',
-  )
-  const [preparationVolume, setPreparationVolume] = useState(
-    definition.preparation.volumeMl > 0 ? String(definition.preparation.volumeMl) : '',
-  )
+  const [preparationAmount, setPreparationAmount] = useState(definition.preparation.editable?'':String(definition.preparation.amount))
+  const [preparationVolume, setPreparationVolume] = useState(definition.preparation.editable?'':String(definition.preparation.volumeMl))
+  const potassium=definition.id==='potassium-infusion'
+  const concentration=Number(preparationAmount)/Number(preparationVolume)
+  const outOfScope=potassium&&Number(preparationVolume)>0&&Number(preparationAmount)*1000>40*Number(preparationVolume)
   const requiresWeight = definition.doseRateUnit.includes('/kg/')
   const numericDoseRate = Number(doseRate)
 
@@ -58,7 +59,10 @@ export function InfusionRateCalculator({ mode, definition, references }: Infusio
         <h3>{definition.title}</h3>
         <p>{definition.description}</p>
       </header>
-      <CalculatorFlow mode={mode} fields={[
+      {potassium && <p className="calculator-warning">{labels[7]}</p>}
+      {definition.id==='norepinephrine-infusion'&&<p className="calculator-warning">{labels[10]}</p>}
+      {Number.isFinite(concentration)&&concentration>0&&<p className={outOfScope?'calculator-warning':'calculator-intro'} role="status">{labels[9]} · {formatCalculatorNumber(concentration*(potassium?1000:1))} {formatCalculatorUnit(definition.preparation.amountUnit)}/{potassium?'L':'mL'} {outOfScope?' · '+labels[8]:''}</p>}
+      <CalculatorFlow confirmation={doseRate+' '+formatCalculatorUnit(definition.doseRateUnit)+(requiresWeight?' · '+weightKg+' kg':'')+' · '+preparationAmount+' '+formatCalculatorUnit(definition.preparation.amountUnit)+' / '+preparationVolume+' mL. '+labels[5]+(potassium?' '+labels[11]:'')} mode={mode} fields={[
         ...(requiresWeight ? [{ id: 'weight', valid: isPositiveInput(weightKg) && Number(weightKg) >= 1 && Number(weightKg) <= 400, error: flow.weight, input: (
           <label>
             <span>{ui.dosingWeight}</span>
@@ -77,7 +81,7 @@ export function InfusionRateCalculator({ mode, definition, references }: Infusio
           <input type="number" min="0" step="any" inputMode="decimal" value={preparationAmount} readOnly={!definition.preparation.editable} onChange={(event) => setPreparationAmount(event.target.value)} />
         </label>
         ) },
-        { id: 'volume', valid: isPositiveInput(preparationVolume), error: flow.positive, input: (
+        { id: 'volume', valid: isPositiveInput(preparationVolume) && !outOfScope, error: outOfScope?labels[8]:flow.positive, input: (
         <label>
           <span>{ui.finalVolume}</span>
           <input type="number" min="0" step="any" inputMode="decimal" value={preparationVolume} readOnly={!definition.preparation.editable} onChange={(event) => setPreparationVolume(event.target.value)} />
@@ -98,6 +102,7 @@ export function InfusionRateCalculator({ mode, definition, references }: Infusio
           <small>
             {ui.preparation}: {formatCalculatorNumber(Number(preparationAmount))} {formatCalculatorUnit(definition.preparation.amountUnit)} / {formatCalculatorNumber(Number(preparationVolume))} mL
           </small>
+          <small>{labels[9]} · {formatCalculatorNumber(concentration*(potassium?1000:1))} {formatCalculatorUnit(definition.preparation.amountUnit)}/{potassium?'L':'mL'}</small>
         </div>
       ) : (
         <p className="calculator-placeholder">{requiresWeight ? ui.infusionPlaceholder : ui.infusionPlaceholderNoWeight}</p>

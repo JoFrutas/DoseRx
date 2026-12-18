@@ -3,6 +3,7 @@ import { InfusionRateCalculator } from './InfusionRateCalculator'
 import { InfusionConversionCalculator } from './InfusionConversionCalculator'
 import { VolumeTimeCalculator } from './VolumeTimeCalculator'
 import { WeightDoseCalculator } from './WeightDoseCalculator'
+import { PumpCheck } from './PumpCheck'
 import { useState } from 'react'
 import { useCalculatorFlowCopy, type CalculatorMode } from './CalculatorFlow'
 
@@ -46,7 +47,9 @@ export function DrugCalculators({ calculators, references }: DrugCalculatorsProp
           case 'volume-time':
             content = <VolumeTimeCalculator mode={mode} definition={calculator} references={references} />
         }
-        return <div key={calculator.id} hidden={mode === 'questions' && calculator.id !== active}>{content}</div>
+        return <div key={calculator.id} hidden={mode === 'questions' && calculator.id !== active}>{content}
+          {(calculator.kind==='infusion-rate'||calculator.kind==='infusion-conversion') && <PumpCheck definition={calculator}/>}
+        </div>
       })}
     </div>
   )

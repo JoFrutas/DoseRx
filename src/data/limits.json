@@ -1,0 +1,282 @@
+[
+  {
+    "id": "amantadina",
+    "why": [
+      "O RCM descreve risco de síndrome neuroléptica maligna na suspensão, sem posologia para a tratar. É necessário um protocolo especializado com ajuste renal.",
+      "The SmPC describes neuroleptic malignant syndrome on withdrawal but gives no treatment dose. A specialist protocol with renal adjustment is needed.",
+      "La ficha técnica describe síndrome neuroléptico maligno tras retirada, sin pauta para tratarlo. Se necesita un protocolo especializado con ajuste renal."
+    ]
+  },
+  {
+    "id": "abciximab",
+    "why": [
+      "O registo de ReoPro consultado foi cancelado. Falta confirmar uma apresentação disponível com RCM vigente e protocolo de intervenção coronária local.",
+      "The reviewed ReoPro registration was cancelled. Confirm an available product with a current SmPC and local coronary intervention protocol.",
+      "Se canceló el registro de ReoPro consultado. Falta confirmar una presentación disponible con ficha técnica vigente y protocolo local de intervención coronaria."
+    ]
+  },
+  {
+    "id": "betametasona",
+    "why": [
+      "Os esquemas antenatais consultados exprimem a dose de forma diferente conforme os sais da suspensão. Confirmar apresentação, equivalência em betametasona e protocolo obstétrico antes de converter para ampolas.",
+      "Reviewed antenatal regimens express doses differently according to the suspension salts. Confirm formulation, betamethasone equivalence and obstetric protocol before converting to ampoules.",
+      "Las pautas prenatales consultadas expresan la dosis de modo distinto según las sales. Confirmar presentación, equivalencia en betametasona y protocolo obstétrico antes de convertir a ampollas."
+    ]
+  },
+  {
+    "id": "edetato-de-calcio-dissodico",
+    "why": [
+      "O rótulo distingue intoxicação assintomática, encefalopatia e nefropatia por chumbo. Confirmar plumbemia, função renal e necessidade de dimercaprol com toxicologia antes de definir a pauta.",
+      "The label separates asymptomatic lead poisoning, encephalopathy and lead nephropathy. Confirm blood lead, renal function and need for dimercaprol with toxicology before selecting a regimen.",
+      "La ficha distingue intoxicación asintomática, encefalopatía y nefropatía por plomo. Confirmar plumbemia, función renal y necesidad de dimercaprol con toxicología antes de elegir pauta."
+    ]
+  },
+  {
+    "id": "levotiroxina",
+    "why": [
+      "Na doação após morte cerebral, o ensaio aleatorizado de levotiroxina IV não aumentou os transplantes cardíacos. Não há suporte para uma dose de rotina. Seguir o protocolo da coordenação de transplantes.",
+      "In donation after brain death the randomised IV levothyroxine trial did not increase heart transplants. Routine dosing lacks support. Follow transplant coordination guidance.",
+      "En donación tras muerte cerebral el ensayo aleatorizado de levotiroxina IV no aumentó los trasplantes cardiacos. No se respalda una dosis rutinaria. Seguir el protocolo de coordinación de trasplantes."
+    ]
+  },
+  {
+    "id": "nicardipina-intra-arterial",
+    "why": [
+      "O RCM consultado restringe a nicardipina a perfusão IV contínua. A via intra-arterial no vasospasmo refratário exige protocolo de neurorradiologia com diluição, dose por território e critérios de suspensão.",
+      "The reviewed SmPC restricts nicardipine to continuous IV infusion. Intra-arterial use for refractory vasospasm needs a neuroradiology protocol for dilution, dose per territory and stopping criteria.",
+      "La ficha técnica consultada limita nicardipino a perfusión IV continua. La vía intraarterial en vasoespasmo refractario requiere protocolo de neurorradiología con dilución, dosis por territorio y criterios de suspensión."
+    ]
+  },
+  {
+    "id": "trazodona",
+    "why": [
+      "A ficha de trazodona consultada descreve depressão, incluindo com ansiedade. Não fornece uma dose para sono ou ritmo circadiano no doente crítico. Falta protocolo específico e avaliação dos efeitos sedativos e cardíacos.",
+      "The reviewed trazodone SmPC covers depression including associated anxiety. It gives no dose for sleep or circadian rhythm in critical illness. A specific protocol and assessment of sedation and cardiac effects are needed.",
+      "La ficha consultada trata depresión con o sin ansiedad. No incluye dosis para sueño o ritmo circadiano en críticos. Falta protocolo específico y valoración de sedación y efectos cardiacos."
+    ]
+  },
+  {
+    "id": "brincidofovir",
+    "why": [
+      "A indicação norte-americana é varíola. O uso em mpox descrito pelos CDC exige acesso especial individual. A dose da varíola não deve ser transposta sem protocolo autorizado.",
+      "The US indication is smallpox. CDC-described mpox use requires individual special access. Do not transfer the smallpox dose without an authorised protocol.",
+      "La indicación estadounidense es viruela. El uso en mpox descrito por los CDC requiere acceso especial individual. No extrapolar la dosis de viruela sin protocolo autorizado."
+    ]
+  },
+  {
+    "id": "dextrano",
+    "why": [
+      "A entrada não identifica peso molecular, concentração ou veículo do dextrano. O rótulo consultado é específico para dextrano 40 e alerta para anafilaxia e alterações da hemostase. Exige produto e indicação excecional confirmados.",
+      "The entry omits dextran molecular weight, strength and vehicle. The reviewed label covers dextran 40 and warns of anaphylaxis and haemostatic effects. Confirm the specific product and exceptional indication.",
+      "La entrada omite peso molecular, concentración y vehículo. La ficha de dextrano 40 advierte de anafilaxia y alteraciones hemostáticas. Confirmar producto e indicación excepcional."
+    ]
+  },
+  {
+    "id": "hidroxietilamido",
+    "why": [
+      "O hidroxietilamido está contraindicado no doente crítico e na sépsis pelo risco renal e de mortalidade. Não propor dose de expansão volémica em UCI.",
+      "Hydroxyethyl starch is contraindicated in critically ill patients and in sepsis owing to renal and mortality risks. No ICU volume expansion dose is appropriate.",
+      "El hidroxietilalmidón está contraindicado en pacientes críticos y en sepsis por riesgo renal y de mortalidad. No procede una dosis para expansión de volumen en UCI."
+    ]
+  },
+  {
+    "id": "insulina-detemir",
+    "why": [
+      "A EMA recomenda não iniciar Levemir em novos doentes devido à descontinuação até ao fim de 2026. Para quem já o utiliza, definir com a equipa uma insulina alternativa, o esquema de transição e o controlo glicémico.",
+      "EMA advises against starting Levemir in new patients due to discontinuation by the end of 2026. For existing users agree an alternative insulin, transition plan and glucose monitoring with the clinical team.",
+      "La EMA recomienda no iniciar Levemir en nuevos pacientes por el cese de comercialización antes de acabar 2026. Para quienes ya lo usan, acordar con el equipo una insulina alternativa, la transición y el control glucémico."
+    ]
+  },
+  {
+    "id": "bezlotoxumab",
+    "why": [
+      "A autorização europeia de Zinplava foi retirada em 20/10/2026 por motivos comerciais. Para prevenir recorrência de C. difficile, confirmar com Infecciologia uma alternativa disponível e o tratamento do episódio atual.",
+      "EU authorisation for Zinplava was withdrawn on 20/10/2026 for commercial reasons. For prevention of C. difficile recurrence confirm an available alternative and treatment of the current episode with infectious diseases.",
+      "La autorización europea de Zinplava se retiró el 20/10/2026 por motivos comerciales. Para prevenir la recurrencia de C. difficile, confirmar con infecciosas una alternativa disponible y el tratamiento del episodio actual."
+    ]
+  },
+  {
+    "id": "lidocaina-intravenosa",
+    "why": [
+      "A analgesia sistémica perioperatória com lidocaína IV está fora da indicação do RCM consultado. Exige protocolo de Anestesiologia, peso ideal, revisão dos restantes anestésicos locais e monitorização de toxicidade. A dose de anestesia regional não é aplicável.",
+      "Systemic perioperative IV lidocaine analgesia is outside the reviewed SmPC. It requires an anaesthesia protocol, ideal weight, review of other local anaesthetics and toxicity monitoring. Regional anaesthesia dosing does not apply.",
+      "La analgesia sistémica perioperatoria con lidocaína IV está fuera de la indicación de la ficha técnica consultada. Requiere protocolo de anestesia, peso ideal, revisión de otros anestésicos locales y control de toxicidad. No aplicar la dosis de anestesia regional."
+    ]
+  },
+  {
+    "id": "ribavirina",
+    "why": [
+      "A indicação de Virazole inalado para VSR grave abrange lactentes e crianças pequenas hospitalizados. A dose não se extrapola ao adulto. É necessário definir a população de risco, a via, a função renal e um protocolo especializado para adultos.",
+      "The inhaled Virazole indication for severe RSV covers hospitalised infants and young children. Do not extrapolate dosing to adults. Establish the risk group, route, renal function and an adult specialist protocol.",
+      "La indicación de Virazole inhalado para VRS grave abarca lactantes y niños pequeños hospitalizados. No extrapolar la dosis al adulto. Definir grupo de riesgo, vía, función renal y protocolo especializado para adultos."
+    ]
+  },
+  {
+    "id": "acido-para-aminossalicilico",
+    "why": [
+      "A autorização europeia de Granupas foi retirada em 04/12/2025. Confirmar com a equipa de tuberculose uma formulação disponível, o perfil de sensibilidade e o esquema combinado antes de definir a dose.",
+      "EU authorisation for Granupas was withdrawn on 04/12/2025. Confirm an available formulation, susceptibility profile and combination regimen with the TB team before dosing.",
+      "La autorización europea de Granupas se retiró el 04/12/2025. Confirmar con el equipo de tuberculosis una formulación disponible, el perfil de sensibilidad y la pauta combinada antes de definir la dosis."
+    ]
+  },
+  {
+    "id": "cloreto-de-sodio-23-4",
+    "why": [
+      "A apresentação consultada a 23,4% é um concentrado para diluição, sem autorização para perfusão direta. Faltam indicação, produto local e protocolo de diluição e acesso vascular.",
+      "The reviewed 23.4% concentrate requires dilution and is not for direct infusion. Confirm indication, local product, dilution and vascular access protocol.",
+      "El concentrado al 23,4% consultado requiere dilución y no admite perfusión directa. Faltan indicación, producto local y protocolo de dilución y acceso vascular."
+    ]
+  },
+  {
+    "id": "plasma-fresco-congelado",
+    "why": [
+      "A NICE desaconselha plasma fresco congelado para reversão de antagonistas da vitamina K. Rever a ficha do complexo protrombínico e o protocolo transfusional se indisponível.",
+      "NICE advises against fresh frozen plasma for vitamin K antagonist reversal. Review the prothrombin complex entry and the transfusion protocol if unavailable.",
+      "NICE desaconseja plasma fresco congelado para revertir antagonistas de la vitamina K. Revisar la ficha del complejo protrombínico y el protocolo transfusional si no está disponible."
+    ]
+  },
+  {
+    "id": "rituximab",
+    "why": [
+      "O RCM de MabThera não define dose para encefalite autoimune. Faltam subtipo, linha de tratamento, rastreio infecioso e protocolo de neuroimunologia.",
+      "The MabThera SmPC gives no autoimmune encephalitis regimen. Subtype, treatment line, infection screening and a neuroimmunology protocol are required.",
+      "La ficha técnica de MabThera no define dosis para encefalitis autoinmune. Faltan subtipo, línea de tratamiento, cribado infeccioso y protocolo de neuroinmunología."
+    ]
+  },
+  {
+    "id": "ciclofosfamida",
+    "why": [
+      "A indicação de encefalite autoimune não consta do RCM consultado de ciclofosfamida. Exige definição do subtipo, imunoterapia prévia e protocolo de proteção vesical e monitorização hematológica.",
+      "Autoimmune encephalitis is absent from the reviewed cyclophosphamide SmPC. Subtype, previous immunotherapy, bladder protection and blood monitoring protocols are needed.",
+      "La encefalitis autoinmune no figura en la ficha técnica consultada de ciclofosfamida. Se requiere subtipo, inmunoterapia previa y protocolos de protección vesical y control hematológico."
+    ]
+  },
+  {
+    "id": "pentobarbital",
+    "why": [
+      "O rótulo de Nembutal descreve controlo de convulsões agudas. Para coma anestésico no estado de mal super-refratário faltam alvo de EEG, perfusão, suporte hemodinâmico e protocolo de desmame.",
+      "Nembutal labelling covers acute convulsions. Anaesthetic coma in super-refractory status epilepticus requires EEG targets, infusion, haemodynamic support and a weaning protocol.",
+      "La ficha de Nembutal cubre convulsiones agudas. El coma anestésico en estatus epiléptico superrefractario requiere objetivos de EEG, perfusión, soporte hemodinámico y protocolo de retirada."
+    ]
+  },
+  {
+    "id": "sevoflurano",
+    "why": [
+      "O RCM consultado cobre anestesia geral. Na epilepsia super-refratária faltam protocolo neurocrítico, sistema de administração e eliminação de gases e titulação por EEG.",
+      "The reviewed SmPC covers general anaesthesia. Super-refractory status requires a neurocritical care protocol, gas delivery and scavenging systems and EEG titration.",
+      "La ficha técnica consultada cubre anestesia general. El estatus epiléptico superrefractario requiere protocolo neurocrítico, administración y evacuación de gases y ajuste por EEG."
+    ]
+  },
+  {
+    "id": "doripenem",
+    "why": [
+      "A autorização europeia de Doribax foi retirada em 2014. Confirmar disponibilidade legal, indicação e informação de produto válida antes de usar uma pauta histórica.",
+      "The EU authorisation for Doribax was withdrawn in 2014. Confirm legal availability, indication and current product information before using a historical regimen.",
+      "La autorización europea de Doribax se retiró en 2014. Confirmar disponibilidad legal, indicación y ficha vigente antes de usar una pauta histórica."
+    ]
+  },
+  {
+    "id": "benzilpenicilina-penicilina-g",
+    "why": [
+      "Penicilina G corresponde à benzilpenicilina. Consultar a ficha benzilpenicilina e confirmar o sal e as unidades antes de prescrever.",
+      "Penicillin G is benzylpenicillin. See the benzylpenicillin entry and check the salt and units before prescribing.",
+      "La penicilina G es bencilpenicilina. Consultar la ficha de bencilpenicilina y comprobar la sal y las unidades antes de prescribir."
+    ]
+  },
+  {
+    "id": "cloreto-de-sodio-7-5",
+    "why": [
+      "A solução hipertónica a 7,5% requer indicação, concentração disponível e protocolo local de correção do sódio. Não extrapolar volumes de outras concentrações.",
+      "Hypertonic 7.5% saline requires an indication, available formulation and local sodium correction protocol. Do not extrapolate volumes from other strengths.",
+      "La solución hipertónica al 7,5% requiere indicación, presentación disponible y protocolo local de corrección del sodio. No extrapolar volúmenes de otras concentraciones."
+    ]
+  },
+  {
+    "id": "epoprostenol-inalado",
+    "why": [
+      "O RCM de Flolan descreve perfusão IV. Para inalação faltam protocolo de nebulização, dispositivo, concentração e validação da dose efetivamente administrada.",
+      "The Flolan SmPC describes IV infusion. Inhalation requires a nebulisation protocol, device, concentration and validation of the delivered dose.",
+      "La ficha técnica de Flolan describe perfusión IV. La inhalación exige protocolo de nebulización, dispositivo, concentración y validación de la dosis administrada."
+    ]
+  },
+  {
+    "id": "antiveneno-especifico-regional",
+    "why": [
+      "A escolha do antiveneno depende da espécie, região e produto disponível. Confirmar com toxicologia a cobertura, a potência por frasco e os critérios de repetição.",
+      "Antivenom choice depends on the species, region and available product. Confirm coverage, potency per vial and repeat criteria with toxicology.",
+      "El antiveneno depende de la especie, región y producto disponible. Confirmar con toxicología la cobertura, potencia por vial y criterios de repetición."
+    ]
+  },
+  {
+    "id": "polimixina-b",
+    "why": [
+      "A informação de prescrição dos EUA e o consenso internacional divergem no ajuste renal da polimixina B IV. Confirmar protocolo de infecciologia, unidade de potência, peso e monitorização antes de calcular.",
+      "US prescribing information and international consensus differ on renal adjustment of IV polymyxin B. Confirm infectious diseases protocol, potency units, weight and monitoring before calculating.",
+      "La información estadounidense y el consenso internacional discrepan sobre el ajuste renal de polimixina B IV. Confirmar protocolo de infecciosas, unidades de potencia, peso y monitorización antes del cálculo."
+    ]
+  },
+  {
+    "id": "domperidona",
+    "why": [
+      "O RCM consultado limita a domperidona a náuseas e vómitos e contraindica obstrução mecânica. Para íleo faltam diagnóstico, exclusão de obstrução e protocolo específico.",
+      "The reviewed SmPC limits domperidone to nausea and vomiting and contraindicates mechanical obstruction. Ileus requires diagnostic clarification, exclusion of obstruction and a specific protocol.",
+      "La ficha técnica revisada limita la domperidona a náuseas y vómitos y contraindica la obstrucción mecánica. Para íleo faltan diagnóstico, exclusión de obstrucción y protocolo específico."
+    ]
+  },
+  {
+    "id": "enalaprilato",
+    "why": [
+      "A rotulagem consultada contempla hipertensão sem via oral viável. Na emergência hipertensiva é necessário identificar a lesão de órgão, a meta temporal e o risco de hipotensão prolongada antes de escolher um esquema IV.",
+      "The reviewed label covers hypertension when oral therapy is impractical. In a hypertensive emergency, establish organ injury, timing of blood pressure targets and prolonged hypotension risk before choosing IV therapy.",
+      "La ficha consultada contempla hipertensión sin vía oral viable. En emergencia hipertensiva deben definirse lesión orgánica, plazos de los objetivos y riesgo de hipotensión prolongada antes de elegir una pauta IV."
+    ]
+  },
+  {
+    "id": "etoposido",
+    "why": [
+      "Em HLH ou síndrome de ativação macrofágica, o uso de etoposido depende do desencadeante, gravidade, função renal e protocolo de Hematologia. Não transpor a posologia oncológica.",
+      "For HLH or macrophage activation syndrome, etoposide use depends on the trigger, severity, kidney function and haematology protocol. Oncology dosing cannot be transferred directly.",
+      "En HLH o síndrome de activación macrofágica, el etopósido depende del desencadenante, gravedad, función renal y protocolo de Hematología. No extrapolar la dosis oncológica."
+    ]
+  },
+  {
+    "id": "insulina-humana-regular",
+    "why": [
+      "Entrada duplicada. Consultar a ficha insulina-regular para insulina humana regular IV e confirmar a concentração e o protocolo aplicável.",
+      "Duplicate entry. See insulina-regular for IV regular human insulin and check strength and applicable protocol.",
+      "Entrada duplicada. Consultar insulina-regular para insulina humana regular IV y confirmar concentración y protocolo aplicable."
+    ]
+  },
+  {
+    "id": "isoflurano",
+    "why": [
+      "A indicação do RCM é anestesia geral. Na epilepsia em estado de mal super-refratário, a orientação consultada admite isoflurano sem definir concentração ou titulação. Exige protocolo específico de neurointensivismo e anestesia com EEG contínuo.",
+      "The SmPC covers general anaesthesia. The guidance reviewed mentions isoflurane in super-refractory status epilepticus without defining a concentration or titration schedule. A specialist neurocritical care and anaesthesia protocol with continuous EEG is required.",
+      "La ficha técnica cubre anestesia general. La guía consultada admite isoflurano en estado epiléptico superrefractario sin definir concentración ni titulación. Hace falta un protocolo específico de neurocríticos y anestesia con EEG continuo."
+    ]
+  },
+  {
+    "id": "trometamol-tham",
+    "why": [
+      "O exemplo de volume máximo na bula de THAM não é coerente com a concentração declarada e a massa indicada. Confirmar a formulação, o limite em massa e a conversão para volume com Farmácia antes de definir a perfusão.",
+      "The maximum volume example in the THAM label conflicts with its stated concentration and mass. Verify formulation, mass limit and conversion to volume with pharmacy before specifying an infusion.",
+      "El ejemplo de volumen máximo de la ficha de THAM no concuerda con la concentración y la masa declaradas. Confirmar formulación, límite en masa y conversión a volumen con Farmacia antes de definir la perfusión."
+    ]
+  },
+  {
+    "id": "concentrado-de-complexo-protrombinico",
+    "why": [
+      "Hemorragia pós-parto. A OMS considera incerta a eficácia do complexo protrombínico. Falta indicação hemostática específica e identificação do produto. Não extrapolar da reversão de antagonistas da vitamina K.",
+      "In postpartum haemorrhage WHO considers the benefit of prothrombin complex uncertain. A specific haemostatic indication and product are needed. Do not extrapolate from vitamin K antagonist reversal.",
+      "En hemorragia posparto la OMS considera incierta la eficacia del complejo protrombínico. Faltan indicación hemostática específica y producto. No extrapolar de la reversión de antagonistas de la vitamina K."
+    ]
+  },
+  {
+    "id": "insulina-glulisina",
+    "why": [
+      "Dose individualizada em unidades de glulisina, por via SC, 0–15 min antes ou logo após a refeição. O RCM não define dose inicial universal. Confirmar a prescrição individual antes de administrar.",
+      "Individualised dose in glulisine units, SC 0–15 min before or soon after the meal. The SmPC gives no universal starting dose. Confirm the individual prescription before administration.",
+      "Dosis individualizada en unidades de glulisina, por vía SC 0–15 min antes o inmediatamente después de comer. La ficha técnica no fija dosis inicial universal. Confirmar la prescripción individual antes de administrar."
+    ]
+  }
+]

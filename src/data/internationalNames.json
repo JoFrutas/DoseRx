@@ -1,0 +1,2767 @@
+{
+  "acenocumarol": [
+    "Acenocumarol",
+    "Acenocoumarol",
+    "acenocumarol"
+  ],
+  "acetato-de-potassio": [
+    "Acetato de potássio",
+    "Potassium acetate",
+    "acetato de potasio"
+  ],
+  "acetazolamida": [
+    "Acetazolamida",
+    "Acetazolamide",
+    "Acetazolamida"
+  ],
+  "acyclovir": [
+    "Aciclovir",
+    "Acyclovir",
+    "aciclovir"
+  ],
+  "acido-acetilsalicilico": [
+    "Ácido acetilsalicílico",
+    "Acetylsalicylic acid",
+    "ácido acetilsalicílico"
+  ],
+  "acido-ascorbico": [
+    "Ácido ascórbico",
+    "ascorbic acid",
+    "ácido ascórbico"
+  ],
+  "acido-folico": [
+    "Ácido fólico",
+    "Folic acid",
+    "ácido fólico"
+  ],
+  "acido-folinico-leucovorina": [
+    "Ácido folínico (leucovorina)",
+    "Folinic acid (leucovorin)",
+    "Ácido folínico (leucovorina)"
+  ],
+  "acido-tranexamico": [
+    "Ácido tranexâmico",
+    "tranexamic acid",
+    "ácido tranexámico"
+  ],
+  "acido-zoledronico": [
+    "Ácido zoledrónico",
+    "Zoledronic acid",
+    "ácido zoledrónico"
+  ],
+  "adenosina": [
+    "Adenosina",
+    "Adenosine",
+    "adenosina"
+  ],
+  "adrenalina": [
+    "Adrenalina",
+    "Adrenaline",
+    "Adrenalina"
+  ],
+  "adrenalina-nebulizada": [
+    "Adrenalina nebulizada",
+    "Nebulized adrenaline",
+    "Adrenalina nebulizada"
+  ],
+  "albumina-humana-20": [
+    "Albumina humana 20%",
+    "Human albumin 20%",
+    "Albúmina humana 20%"
+  ],
+  "albumina-humana-25": [
+    "Albumina humana 25%",
+    "Human albumin 25%",
+    "Albúmina humana 25%"
+  ],
+  "albumina-humana-5": [
+    "Albumina humana 5%",
+    "Human albumin 5%",
+    "Albúmina humana 5%"
+  ],
+  "alopurinol": [
+    "Alopurinol",
+    "Allopurinol",
+    "alopurinol"
+  ],
+  "alteplase": [
+    "Alteplase",
+    "Alteplase",
+    "Alteplasa"
+  ],
+  "amantadina": [
+    "Amantadina",
+    "Amantadine",
+    "amantadina"
+  ],
+  "amicacina": [
+    "Amicacina",
+    "Amikacin",
+    "amikacina"
+  ],
+  "amiodarone": [
+    "Amiodarona",
+    "Amiodarone",
+    "Amiodarona"
+  ],
+  "amoxicilina": [
+    "Amoxicilina",
+    "Amoxicillin",
+    "amoxicilina"
+  ],
+  "amoxicilina-acido-clavulanico": [
+    "Amoxicilina/ácido clavulânico",
+    "Amoxicillin/clavulanic acid",
+    "Amoxicilina/ácido clavulánico"
+  ],
+  "ampicilina": [
+    "Ampicilina",
+    "Ampicillin",
+    "ampicilina"
+  ],
+  "ampicilina-sulbactam": [
+    "Ampicilina/sulbactam",
+    "Ampicillin/sulbactam",
+    "Ampicilina/sulbactam"
+  ],
+  "andexanet-alfa": [
+    "Andexanet alfa",
+    "Andexanet alfa",
+    "andexanet alfa"
+  ],
+  "anfotericina-b-desoxicolato": [
+    "Anfotericina B desoxicolato",
+    "Amphotericin B deoxycholate",
+    "Anfotericina B desoxicolato"
+  ],
+  "anfotericina-b-lipossomica": [
+    "Anfotericina B lipossómica",
+    "Liposomal amphotericin B",
+    "Anfotericina B liposomal"
+  ],
+  "anidulafungina": [
+    "Anidulafungina",
+    "Anidulafungin",
+    "anidulafungina"
+  ],
+  "apixabano": [
+    "Apixabano",
+    "Apixaban",
+    "apixabán"
+  ],
+  "argatroban": [
+    "Argatroban",
+    "Argatroban",
+    "argatrobán"
+  ],
+  "artesunato-intravenoso": [
+    "Artesunato intravenoso",
+    "Intravenous artesunate",
+    "artesunato intravenoso"
+  ],
+  "atracurio": [
+    "Atracúrio",
+    "Atracurium",
+    "atracurio"
+  ],
+  "atropina": [
+    "Atropina",
+    "Atropine",
+    "atropina"
+  ],
+  "azitromicina": [
+    "Azitromicina",
+    "Azithromycin",
+    "Azitromicina"
+  ],
+  "aztreonam": [
+    "Aztreonam",
+    "Aztreonam",
+    "Aztreonam"
+  ],
+  "azul-de-metileno": [
+    "Azul de metileno",
+    "methylene blue",
+    "azul de metileno"
+  ],
+  "benzilpenicilina": [
+    "Benzilpenicilina",
+    "Benzylpenicillin",
+    "bencilpenicilina"
+  ],
+  "benzilpenicilina-penicilina-g": [
+    "Benzilpenicilina (penicilina G)",
+    "Benzylpenicillin (penicillin G)",
+    "Bencilpenicilina (penicilina G)"
+  ],
+  "bicarbonato-de-sodio": [
+    "Bicarbonato de sódio",
+    "Sodium bicarbonate",
+    "bicarbonato de sodio"
+  ],
+  "bisacodilo": [
+    "Bisacodilo",
+    "Bisacodyl",
+    "bisacodilo"
+  ],
+  "bivalirudina": [
+    "Bivalirudina",
+    "Bivalirudin",
+    "bivalirudina"
+  ],
+  "bromocriptina": [
+    "Bromocriptina",
+    "Bromocriptine",
+    "bromocriptina"
+  ],
+  "bumetanida": [
+    "Bumetanida",
+    "Bumetanide",
+    "bumetanida"
+  ],
+  "calcitonina": [
+    "Calcitonina",
+    "Calcitonin",
+    "calcitonina"
+  ],
+  "calcitriol": [
+    "Calcitriol",
+    "Calcitriol",
+    "calcitriol"
+  ],
+  "cangrelor": [
+    "Cangrelor",
+    "Cangrelor",
+    "Cangrelor"
+  ],
+  "caplacizumab": [
+    "Caplacizumab",
+    "Caplacizumab",
+    "caplacizumab"
+  ],
+  "carbetocina": [
+    "Carbetocina",
+    "Carbetocin",
+    "carbetocina"
+  ],
+  "carboprost": [
+    "Carboprost",
+    "Carboprost",
+    "carboprost"
+  ],
+  "carvao-activado": [
+    "Carvão activado",
+    "Activated carbon",
+    "Carbón activado"
+  ],
+  "caspofungina": [
+    "Caspofungina",
+    "Caspofungin",
+    "Caspofungina"
+  ],
+  "cefazolina": [
+    "Cefazolina",
+    "Cefazolin",
+    "Cefazolina"
+  ],
+  "cefepima": [
+    "Cefepima",
+    "Cefepime",
+    "Cefepima"
+  ],
+  "cefiderocol": [
+    "Cefiderocol",
+    "Cefiderocol",
+    "Cefiderocol"
+  ],
+  "cefotaxima": [
+    "Cefotaxima",
+    "Cefotaxime",
+    "Cefotaxima"
+  ],
+  "cefoxitina": [
+    "Cefoxitina",
+    "Cefoxitin",
+    "cefoxitina"
+  ],
+  "ceftarolina": [
+    "Ceftarolina",
+    "Ceftaroline",
+    "Ceftarolina"
+  ],
+  "ceftazidima": [
+    "Ceftazidima",
+    "Ceftazidime",
+    "ceftazidima"
+  ],
+  "ceftazidima-avibactam": [
+    "Ceftazidima/avibactam",
+    "Ceftazidime/avibactam",
+    "Ceftazidima/avibactam"
+  ],
+  "ceftobiprole": [
+    "Ceftobiprole",
+    "Ceftobiprole",
+    "ceftobiprol"
+  ],
+  "ceftolozano-tazobactam": [
+    "Ceftolozano/tazobactam",
+    "Ceftolozane/tazobactam",
+    "Ceftolozano/tazobactam"
+  ],
+  "ceftriaxona": [
+    "Ceftriaxona",
+    "Ceftriaxone",
+    "ceftriaxona"
+  ],
+  "cefuroxima": [
+    "Cefuroxima",
+    "Cefuroxime",
+    "cefuroxima"
+  ],
+  "cetamina": [
+    "Cetamina",
+    "Ketamine",
+    "ketamina"
+  ],
+  "cianocobalamina": [
+    "Cianocobalamina",
+    "Cyanocobalamin",
+    "cianocobalamina"
+  ],
+  "ciclosporina": [
+    "Ciclosporina",
+    "Cyclosporine",
+    "ciclosporina"
+  ],
+  "ciclossilicato-de-zirconio-sodico": [
+    "Ciclossilicato de zircónio sódico",
+    "Sodium zirconium cyclosilicate",
+    "Ciclosilicato de sodio y circonio"
+  ],
+  "cipro-heptadina": [
+    "Cipro-heptadina",
+    "Cyproheptadine",
+    "ciproheptadina"
+  ],
+  "ciprofloxacina": [
+    "Ciprofloxacina",
+    "Ciprofloxacin",
+    "ciprofloxacina"
+  ],
+  "cisatracurio": [
+    "Cisatracúrio",
+    "Cisatracurium",
+    "cisatracurio"
+  ],
+  "claritromicina": [
+    "Claritromicina",
+    "Clarithromycin",
+    "claritromicina"
+  ],
+  "clevidipina": [
+    "Clevidipina",
+    "Clevidipine",
+    "Clevidipina"
+  ],
+  "clindamicina": [
+    "Clindamicina",
+    "Clindamycin",
+    "clindamicina"
+  ],
+  "clonidina": [
+    "Clonidina",
+    "Clonidine",
+    "clonidina"
+  ],
+  "clopidogrel": [
+    "Clopidogrel",
+    "Clopidogrel",
+    "clopidogrel"
+  ],
+  "cloranfenicol": [
+    "Cloranfenicol",
+    "Chloramphenicol",
+    "cloranfenicol"
+  ],
+  "cloreto-de-calcio": [
+    "Cloreto de cálcio",
+    "calcium chloride",
+    "cloruro de calcio"
+  ],
+  "cloreto-de-magnesio": [
+    "Cloreto de magnésio",
+    "magnesium chloride",
+    "cloruro de magnesio"
+  ],
+  "potassium-chloride": [
+    "Cloreto de potássio",
+    "potassium chloride",
+    "cloruro de potasio"
+  ],
+  "cloreto-de-sodio-0-9": [
+    "Cloreto de sódio 0,9%",
+    "Sodium chloride 0.9%",
+    "Cloruro de sodio 0,9%"
+  ],
+  "cloreto-de-sodio-23-4": [
+    "Cloreto de sódio 23,4%",
+    "Sodium chloride 23.4%",
+    "Cloruro de sodio 23,4%"
+  ],
+  "cloreto-de-sodio-3": [
+    "Cloreto de sódio 3%",
+    "Sodium chloride 3%",
+    "Cloruro de sodio 3%"
+  ],
+  "cloreto-de-sodio-7-5": [
+    "Cloreto de sódio 7,5%",
+    "Sodium chloride 7.5%",
+    "Cloruro de sodio 7,5%"
+  ],
+  "cloreto-de-sodio-hipertonico": [
+    "Cloreto de sódio hipertónico",
+    "Hypertonic sodium chloride",
+    "Cloruro de sodio hipertónico"
+  ],
+  "clorotiazida": [
+    "Clorotiazida",
+    "Chlorothiazide",
+    "clorotiazida"
+  ],
+  "clortalidona": [
+    "Clortalidona",
+    "Chlorthalidone",
+    "clortalidona"
+  ],
+  "colestiramina": [
+    "Colestiramina",
+    "Cholestyramine",
+    "colestiramina"
+  ],
+  "colistimetato-de-sodio-colistina": [
+    "Colistimetato de sódio (colistina)",
+    "Colistimethate Sodium (Colistin)",
+    "Colistimetato de sodio (colistina)"
+  ],
+  "concentrado-de-complexo-protrombinico": [
+    "Concentrado de complexo protrombínico",
+    "Prothrombin complex concentrate",
+    "Concentrado de complejo de protrombina"
+  ],
+  "concentrado-de-complexo-protrombinico-de-4-factores": [
+    "Concentrado de complexo protrombínico de 4 factores",
+    "4-factor prothrombin complex concentrate",
+    "Concentrado de complejo de protrombina de 4 factores"
+  ],
+  "concentrado-de-fibrinogenio": [
+    "Concentrado de fibrinogénio",
+    "Fibrinogen concentrate",
+    "concentrado de fibrinógeno"
+  ],
+  "concentrado-eritrocitario": [
+    "Concentrado eritrocitário",
+    "erythrocyte concentrate",
+    "concentrado de eritrocitos"
+  ],
+  "concentrado-plaquetario": [
+    "Concentrado plaquetário",
+    "Platelet concentrate",
+    "concentrado de plaquetas"
+  ],
+  "crioprecipitado": [
+    "Crioprecipitado",
+    "Cryoprecipitate",
+    "crioprecipitado"
+  ],
+  "dabigatrano": [
+    "Dabigatrano",
+    "Dabigatran",
+    "Dabigatrán"
+  ],
+  "dalteparina": [
+    "Dalteparina",
+    "Dalteparin",
+    "Dalteparina"
+  ],
+  "danaparoide": [
+    "Danaparóide",
+    "Danaparoid",
+    "danaparoide"
+  ],
+  "dantroleno": [
+    "Dantroleno",
+    "Dantrolene",
+    "dantroleno"
+  ],
+  "daptomicina": [
+    "Daptomicina",
+    "Daptomycin",
+    "daptomicina"
+  ],
+  "desferroxamina": [
+    "Desferroxamina",
+    "Desferoxamine",
+    "desferoxamina"
+  ],
+  "desmopressina": [
+    "Desmopressina",
+    "Desmopressin",
+    "desmopresina"
+  ],
+  "dexametasona": [
+    "Dexametasona",
+    "Dexamethasone",
+    "dexametasona"
+  ],
+  "dexmedetomidina": [
+    "Dexmedetomidina",
+    "Dexmedetomidine",
+    "dexmedetomidina"
+  ],
+  "diazepam": [
+    "Diazepam",
+    "Diazepam",
+    "diazepam"
+  ],
+  "digoxina": [
+    "Digoxina",
+    "Digoxin",
+    "digoxina"
+  ],
+  "diltiazem": [
+    "Diltiazem",
+    "Diltiazem",
+    "diltiazem"
+  ],
+  "dinitrato-de-isossorbida": [
+    "Dinitrato de isossorbida",
+    "Isosorbide dinitrate",
+    "dinitrato de isosorbida"
+  ],
+  "dobutamina": [
+    "Dobutamina",
+    "Dobutamine",
+    "dobutamina"
+  ],
+  "dopamina": [
+    "Dopamina",
+    "Dopamine",
+    "dopamina"
+  ],
+  "doxiciclina": [
+    "Doxiciclina",
+    "Doxycycline",
+    "doxiciclina"
+  ],
+  "edoxabano": [
+    "Edoxabano",
+    "Edoxaban",
+    "Edoxabán"
+  ],
+  "efedrina": [
+    "Efedrina",
+    "Ephedrine",
+    "Efedrina"
+  ],
+  "electrolitos-para-nutricao-parenterica": [
+    "Electrólitos para nutrição parentérica",
+    "Electrolytes for parenteral nutrition",
+    "Electrolitos para nutrición parenteral."
+  ],
+  "emulsao-lipidica-com-oleo-de-peixe": [
+    "Emulsão lipídica com óleo de peixe",
+    "Lipid emulsion with fish oil",
+    "Emulsión lipídica con aceite de pescado."
+  ],
+  "emulsao-lipidica-de-oleo-de-soja": [
+    "Emulsão lipídica de óleo de soja",
+    "Soybean oil lipid emulsion",
+    "Emulsión lipídica de aceite de soja"
+  ],
+  "emulsao-lipidica-intravenosa": [
+    "Emulsão lipídica intravenosa",
+    "Intravenous lipid emulsion",
+    "Emulsión lipídica intravenosa"
+  ],
+  "emulsao-lipidica-mct-lct": [
+    "Emulsão lipídica MCT/LCT",
+    "MCT/LCT lipid emulsion",
+    "Emulsión lipídica MCT/LCT"
+  ],
+  "enoxaparin": [
+    "Enoxaparina",
+    "Enoxaparin",
+    "enoxaparina"
+  ],
+  "eplerenona": [
+    "Eplerenona",
+    "Eplerenone",
+    "eplerenona"
+  ],
+  "epoprostenol-inalado": [
+    "Epoprostenol inalado",
+    "Inhaled epoprostenol",
+    "Epoprostenol inhalado"
+  ],
+  "eritromicina": [
+    "Eritromicina",
+    "Erythromycin",
+    "eritromicina"
+  ],
+  "ertapenem": [
+    "Ertapenem",
+    "Ertapenem",
+    "Ertapenem"
+  ],
+  "esmolol": [
+    "Esmolol",
+    "Esmolol",
+    "esmolol"
+  ],
+  "esomeprazol": [
+    "Esomeprazol",
+    "Esomeprazole",
+    "esomeprazol"
+  ],
+  "espironolactona": [
+    "Espironolactona",
+    "Spironolactone",
+    "espironolactona"
+  ],
+  "etanol-intravenoso": [
+    "Etanol intravenoso",
+    "Intravenous ethanol",
+    "Etanol intravenoso"
+  ],
+  "etomidato": [
+    "Etomidato",
+    "Etomidate",
+    "etomidato"
+  ],
+  "fenilefrina": [
+    "Fenilefrina",
+    "Phenylephrine",
+    "Fenilefrina"
+  ],
+  "fenitoina": [
+    "Fenitoína",
+    "Phenytoin",
+    "fenitoína"
+  ],
+  "fenobarbital": [
+    "Fenobarbital",
+    "Phenobarbital",
+    "fenobarbital"
+  ],
+  "fentanilo": [
+    "Fentanilo",
+    "Fentanyl",
+    "Fentanilo"
+  ],
+  "fidaxomicina": [
+    "Fidaxomicina",
+    "Fidaxomicin",
+    "Fidaxomicina"
+  ],
+  "flucitosina": [
+    "Flucitosina",
+    "Flucytosine",
+    "flucitosina"
+  ],
+  "flucloxacilina": [
+    "Flucloxacilina",
+    "Flucloxacillin",
+    "flucloxacilina"
+  ],
+  "fluconazole": [
+    "Fluconazol",
+    "Fluconazole",
+    "fluconazol"
+  ],
+  "fludrocortisona": [
+    "Fludrocortisona",
+    "Fludrocortisone",
+    "fludrocortisona"
+  ],
+  "flumazenilo": [
+    "Flumazenilo",
+    "Flumazenil",
+    "flumazenilo"
+  ],
+  "fomepizole": [
+    "Fomepizol",
+    "Fomepizole",
+    "fomepizol"
+  ],
+  "fondaparinux": [
+    "Fondaparinux",
+    "Fondaparinux",
+    "fondaparinux"
+  ],
+  "foscarnet": [
+    "Foscarnet",
+    "Foscarnet",
+    "Foscarnet"
+  ],
+  "fosfato-de-potassio": [
+    "Fosfato de potássio",
+    "Potassium Phosphate",
+    "Fosfato de potasio"
+  ],
+  "fosfato-de-sodio": [
+    "Fosfato de sódio",
+    "Sodium Phosphate",
+    "Fosfato de sodio"
+  ],
+  "fosfenitoina": [
+    "Fosfenitoína",
+    "Fosphenytoin",
+    "fosfenitoína"
+  ],
+  "fosfomicina-intravenosa": [
+    "Fosfomicina intravenosa",
+    "Intravenous phosfomycin",
+    "fosfomicina intravenosa"
+  ],
+  "fragmentos-fab-antidigoxina": [
+    "Fragmentos Fab antidigoxina",
+    "Antidigoxin Fab Fragments",
+    "Fragmentos fabulosos de antidigoxina"
+  ],
+  "furosemide": [
+    "Furosemida",
+    "Furosemide",
+    "furosemida"
+  ],
+  "ganciclovir": [
+    "Ganciclovir",
+    "Ganciclovir",
+    "ganciclovir"
+  ],
+  "gentamicina": [
+    "Gentamicina",
+    "Gentamicin",
+    "gentamicina"
+  ],
+  "glicerina": [
+    "Glicerina",
+    "Glycerin",
+    "glicerina"
+  ],
+  "glicopirrolato": [
+    "Glicopirrolato",
+    "Glycopyrrolate",
+    "glicopirrolato"
+  ],
+  "glicose": [
+    "Glicose",
+    "Glucose",
+    "glucosa"
+  ],
+  "glicose-10": [
+    "Glicose 10%",
+    "Glucose 10%",
+    "Glucosa 10%"
+  ],
+  "glicose-20": [
+    "Glicose 20%",
+    "Glucose 20%",
+    "Glucosa 20%"
+  ],
+  "glicose-30": [
+    "Glicose 30%",
+    "Glucose 30%",
+    "Glucosa 30%"
+  ],
+  "glicose-50": [
+    "Glicose 50%",
+    "Glucose 50%",
+    "Glucosa 50%"
+  ],
+  "glicose-hipertonica": [
+    "Glicose hipertónica",
+    "Hypertonic glucose",
+    "Glucosa hipertónica"
+  ],
+  "glicose-para-nutricao-parenterica": [
+    "Glicose para nutrição parentérica",
+    "Glucose for parenteral nutrition",
+    "Glucosa para nutrición parenteral."
+  ],
+  "glucagon": [
+    "Glucagon",
+    "Glucagon",
+    "glucagón"
+  ],
+  "glucarpidase": [
+    "Glucarpidase",
+    "Glucarpidase",
+    "glucarpidasa"
+  ],
+  "gluconato-de-calcio": [
+    "Gluconato de cálcio",
+    "Calcium Gluconate",
+    "Gluconato de calcio"
+  ],
+  "granisetrom": [
+    "Granisetrom",
+    "Granisetron",
+    "Granisetrón"
+  ],
+  "haloperidol": [
+    "Haloperidol",
+    "Haloperidol",
+    "haloperidol"
+  ],
+  "heparina-nao-fraccionada": [
+    "Heparina não fraccionada",
+    "Unfractionated heparin",
+    "heparina no fraccionada"
+  ],
+  "hidralazina": [
+    "Hidralazina",
+    "Hydralazine",
+    "hidralazina"
+  ],
+  "hidroclorotiazida": [
+    "Hidroclorotiazida",
+    "Hydrochlorothiazide",
+    "Hidroclorotiazida"
+  ],
+  "hydrocortisone": [
+    "Hidrocortisona",
+    "Hydrocortisone",
+    "hidrocortisona"
+  ],
+  "hidroxiureia": [
+    "Hidroxiureia",
+    "Hydroxyurea",
+    "Hidroxiurea"
+  ],
+  "hidroxocobalamina": [
+    "Hidroxocobalamina",
+    "Hydroxocobalamin",
+    "Hidroxocobalamina"
+  ],
+  "idarucizumab": [
+    "Idarucizumab",
+    "Idarucizumab",
+    "Idarucizumab"
+  ],
+  "iloprost-inalado": [
+    "Iloprost inalado",
+    "Inhaled iloprost",
+    "Iloprost inhalado"
+  ],
+  "imipenem-cilastatina": [
+    "Imipenem/cilastatina",
+    "Imipenem/cilastatin",
+    "Imipenem/cilastatina"
+  ],
+  "imipenem-cilastatina-relebactam": [
+    "Imipenem/cilastatina/relebactam",
+    "Imipenem/cilastatin/relebactam",
+    "Imipenem/cilastatina/relebactam"
+  ],
+  "imunoglobulina-humana-antitetanica": [
+    "Imunoglobulina humana antitetânica",
+    "Human tetanus immunoglobulin",
+    "Inmunoglobulina humana contra el tétanos"
+  ],
+  "imunoglobulina-humana-intravenosa": [
+    "Imunoglobulina humana intravenosa",
+    "Intravenous human immunoglobulin",
+    "Inmunoglobulina humana intravenosa"
+  ],
+  "insulina-aspart": [
+    "Insulina aspart",
+    "Insulin aspart",
+    "insulina aspart"
+  ],
+  "insulina-degludec": [
+    "Insulina degludec",
+    "Insulin degludec",
+    "insulina degludec"
+  ],
+  "insulina-detemir": [
+    "Insulina detemir",
+    "Insulin detemir",
+    "insulina detemir"
+  ],
+  "insulina-em-alta-dose-com-euglicemia": [
+    "Insulina em alta dose com euglicemia",
+    "High-dose insulin with euglycemia",
+    "Insulina en dosis altas con euglucemia"
+  ],
+  "insulina-glargina": [
+    "Insulina glargina",
+    "Insulin glargine",
+    "insulina glargina"
+  ],
+  "insulina-glulisina": [
+    "Insulina glulisina",
+    "Insulin glulisine",
+    "insulina glulisina"
+  ],
+  "insulina-humana-regular": [
+    "Insulina humana regular",
+    "Regular human insulin",
+    "Insulina humana regular"
+  ],
+  "insulina-lispro": [
+    "Insulina lispro",
+    "lispro insulin",
+    "insulina lispro"
+  ],
+  "insulina-regular": [
+    "Insulina regular",
+    "Regular insulin",
+    "insulina regular"
+  ],
+  "iodeto-de-potassio": [
+    "Iodeto de potássio",
+    "Potassium iodide",
+    "yoduro de potasio"
+  ],
+  "ipratropio": [
+    "Ipratrópio",
+    "Ipratropium",
+    "Ipratropio"
+  ],
+  "isavuconazol": [
+    "Isavuconazol",
+    "Isavuconazole",
+    "isavuconazol"
+  ],
+  "isoprenalina": [
+    "Isoprenalina",
+    "Isoprenaline",
+    "isoprenalina"
+  ],
+  "ivermectina": [
+    "Ivermectina",
+    "Ivermectin",
+    "ivermectina"
+  ],
+  "l-carnitina": [
+    "L-carnitina",
+    "L-carnitine",
+    "L-carnitina"
+  ],
+  "labetalol": [
+    "Labetalol",
+    "Labetalol",
+    "Labetalol"
+  ],
+  "lacosamida": [
+    "Lacosamida",
+    "Lacosamide",
+    "Lacosamida"
+  ],
+  "lactato-de-ringer": [
+    "Lactato de Ringer",
+    "Ringer's Lactate",
+    "Lactato de Ringer"
+  ],
+  "lactulose": [
+    "Lactulose",
+    "Lactulose",
+    "lactulosa"
+  ],
+  "lansoprazol": [
+    "Lansoprazol",
+    "Lansoprazole",
+    "Lansoprazol"
+  ],
+  "levetiracetam": [
+    "Levetiracetam",
+    "Levetiracetam",
+    "levetiracetam"
+  ],
+  "levofloxacina": [
+    "Levofloxacina",
+    "Levofloxacin",
+    "levofloxacina"
+  ],
+  "levotiroxina-intravenosa": [
+    "Levotiroxina intravenosa",
+    "Intravenous levothyroxine",
+    "Levotiroxina intravenosa"
+  ],
+  "lidocaina": [
+    "Lidocaína",
+    "Lidocaine",
+    "lidocaína"
+  ],
+  "linezolida": [
+    "Linezolida",
+    "Linezolid",
+    "Linezolid"
+  ],
+  "liotironina": [
+    "Liotironina",
+    "Liothyronine",
+    "liotironina"
+  ],
+  "lorazepam": [
+    "Lorazepam",
+    "Lorazepam",
+    "Lorazepam"
+  ],
+  "macrogol-polietilenoglicol": [
+    "Macrogol (polietilenoglicol)",
+    "Macrogol (polyethylene glycol)",
+    "Macrogol (polietilenglicol)"
+  ],
+  "manitol": [
+    "Manitol",
+    "Mannitol",
+    "manitol"
+  ],
+  "meropenem": [
+    "Meropenem",
+    "Meropenem",
+    "meropenem"
+  ],
+  "meropenem-vaborbactam": [
+    "Meropenem/vaborbactam",
+    "Meropenem/vaborbactam",
+    "Meropenem/vaborbactam"
+  ],
+  "metamizol": [
+    "Metamizol",
+    "Metamizole",
+    "metamizol"
+  ],
+  "metilergometrina": [
+    "Metilergometrina",
+    "Methylergometrine",
+    "Metilergometrina"
+  ],
+  "metilprednisolona": [
+    "Metilprednisolona",
+    "Methylprednisolone",
+    "Metilprednisolona"
+  ],
+  "metoclopramida": [
+    "Metoclopramida",
+    "Metoclopramide",
+    "metoclopramida"
+  ],
+  "metolazona": [
+    "Metolazona",
+    "Metolazone",
+    "metolazona"
+  ],
+  "metoprolol": [
+    "Metoprolol",
+    "Metoprolol",
+    "metoprolol"
+  ],
+  "metronidazol": [
+    "Metronidazol",
+    "Metronidazole",
+    "metronidazol"
+  ],
+  "micafungina": [
+    "Micafungina",
+    "Micafungin",
+    "Micafungina"
+  ],
+  "midazolam": [
+    "Midazolam",
+    "Midazolam",
+    "Midazolam"
+  ],
+  "milrinona": [
+    "Milrinona",
+    "Milrinone",
+    "Milrinona"
+  ],
+  "minociclina": [
+    "Minociclina",
+    "Minocycline",
+    "minociclina"
+  ],
+  "misoprostol": [
+    "Misoprostol",
+    "Misoprostol",
+    "misoprostol"
+  ],
+  "morfina": [
+    "Morfina",
+    "Morphine",
+    "morfina"
+  ],
+  "moxifloxacina": [
+    "Moxifloxacina",
+    "Moxifloxacin",
+    "moxifloxacina"
+  ],
+  "multivitaminico-intravenoso": [
+    "Multivitamínico intravenoso",
+    "Intravenous multivitamin",
+    "Multivitamina intravenosa"
+  ],
+  "n-acetilcisteina": [
+    "N-acetilcisteína",
+    "N-acetylcysteine",
+    "N-acetilcisteína"
+  ],
+  "naloxona": [
+    "Naloxona",
+    "Naloxone",
+    "naloxona"
+  ],
+  "neostigmina": [
+    "Neostigmina",
+    "Neostigmine",
+    "Neostigmina"
+  ],
+  "nicardipina": [
+    "Nicardipina",
+    "Nicardipine",
+    "nicardipina"
+  ],
+  "nifedipina": [
+    "Nifedipina",
+    "Nifedipine",
+    "nifedipina"
+  ],
+  "nimodipina": [
+    "Nimodipina",
+    "Nimodipine",
+    "Nimodipina"
+  ],
+  "nirmatrelvir-ritonavir": [
+    "Nirmatrelvir/ritonavir",
+    "Nirmatrelvir/ritonavir",
+    "Nirmatrelvir/ritonavir"
+  ],
+  "nitroglicerina": [
+    "Nitroglicerina",
+    "Nitroglycerin",
+    "nitroglicerina"
+  ],
+  "nitroprussiato-de-sodio": [
+    "Nitroprussiato de sódio",
+    "Sodium nitroprusside",
+    "Nitroprusiato de sodio"
+  ],
+  "norepinephrine": [
+    "Noradrenalina",
+    "Noradrenaline",
+    "noradrenalina"
+  ],
+  "obidoxima": [
+    "Obidoxima",
+    "Obidoxime",
+    "Obidoxima"
+  ],
+  "octreotido": [
+    "Octreótido",
+    "Octreotide",
+    "Octreotida"
+  ],
+  "olanzapina": [
+    "Olanzapina",
+    "Olanzapine",
+    "olanzapina"
+  ],
+  "oligoelementos-intravenosos": [
+    "Oligoelementos intravenosos",
+    "Intravenous trace elements",
+    "Oligoelementos intravenosos"
+  ],
+  "omeprazol": [
+    "Omeprazol",
+    "Omeprazole",
+    "omeprazol"
+  ],
+  "ondansetrom": [
+    "Ondansetrom",
+    "Ondansetron",
+    "ondansetrón"
+  ],
+  "oseltamivir": [
+    "Oseltamivir",
+    "Oseltamivir",
+    "oseltamivir"
+  ],
+  "oxido-nitrico-inalado": [
+    "Óxido nítrico inalado",
+    "Inhaled nitric oxide",
+    "Óxido nítrico inhalado"
+  ],
+  "oxitocina": [
+    "Oxitocina",
+    "Oxytocin",
+    "oxitocina"
+  ],
+  "palonossetrom": [
+    "Palonossetrom",
+    "Palonosetron",
+    "Palonosetrón"
+  ],
+  "pamidronato": [
+    "Pamidronato",
+    "Pamidronate",
+    "pamidronato"
+  ],
+  "pantoprazole": [
+    "Pantoprazol",
+    "Pantoprazole",
+    "pantoprazol"
+  ],
+  "paracetamol": [
+    "Paracetamol",
+    "Paracetamol",
+    "Paracetamol"
+  ],
+  "patiromer": [
+    "Patiromer",
+    "Patiromer",
+    "patirómero"
+  ],
+  "pentamidina": [
+    "Pentamidina",
+    "Pentamidine",
+    "pentamidina"
+  ],
+  "picossulfato-de-sodio": [
+    "Picossulfato de sódio",
+    "Sodium picosulfate",
+    "picosulfato de sodio"
+  ],
+  "piperacilina-tazobactam": [
+    "Piperacilina/tazobactam",
+    "Piperacillin/tazobactam",
+    "Piperacilina/tazobactam"
+  ],
+  "piridostigmina": [
+    "Piridostigmina",
+    "Pyridostigmine",
+    "piridostigmina"
+  ],
+  "piridoxina": [
+    "Piridoxina",
+    "Pyridoxine",
+    "piridoxina"
+  ],
+  "plasma-fresco-congelado": [
+    "Plasma fresco congelado",
+    "Fresh frozen plasma",
+    "Plasma fresco congelado"
+  ],
+  "plasma-lyte": [
+    "Plasma-Lyte",
+    "Plasma-Lyte",
+    "Plasma-Lyte"
+  ],
+  "polimixina-b": [
+    "Polimixina B",
+    "Polymyxin B",
+    "Polimixina B"
+  ],
+  "posaconazol": [
+    "Posaconazol",
+    "Posaconazole",
+    "posaconazol"
+  ],
+  "pralidoxima": [
+    "Pralidoxima",
+    "Pralidoxime",
+    "pralidoxima"
+  ],
+  "prasugrel": [
+    "Prasugrel",
+    "Prasugrel",
+    "prasugrel"
+  ],
+  "prednisolona": [
+    "Prednisolona",
+    "Prednisolone",
+    "prednisolona"
+  ],
+  "procainamida": [
+    "Procainamida",
+    "Procainamide",
+    "procainamida"
+  ],
+  "propiltiouracilo": [
+    "Propiltiouracilo",
+    "Propylthiouracil",
+    "propiltiouracilo"
+  ],
+  "propofol": [
+    "Propofol",
+    "Propofol",
+    "propofol"
+  ],
+  "propranolol": [
+    "Propranolol",
+    "Propranolol",
+    "propranolol"
+  ],
+  "protamina": [
+    "Protamina",
+    "Protamine",
+    "Protamina"
+  ],
+  "quetiapina": [
+    "Quetiapina",
+    "Quetiapine",
+    "quetiapina"
+  ],
+  "quinina": [
+    "Quinina",
+    "Quinine",
+    "quinina"
+  ],
+  "rasburicase": [
+    "Rasburicase",
+    "Rasburicase",
+    "rasburicasa"
+  ],
+  "remdesivir": [
+    "Remdesivir",
+    "Remdesivir",
+    "Remdesivir"
+  ],
+  "remifentanilo": [
+    "Remifentanilo",
+    "Remifentanil",
+    "Remifentanilo"
+  ],
+  "rifampicina": [
+    "Rifampicina",
+    "Rifampicin",
+    "Rifampicina"
+  ],
+  "rifaximina": [
+    "Rifaximina",
+    "Rifaximin",
+    "Rifaximina"
+  ],
+  "rituximab": [
+    "Rituximab",
+    "Rituximab",
+    "Rituximab"
+  ],
+  "rivaroxabano": [
+    "Rivaroxabano",
+    "Rivaroxaban",
+    "Rivaroxabán"
+  ],
+  "rocuronium": [
+    "Rocurónio",
+    "Rocuronium",
+    "rocuronio"
+  ],
+  "salbutamol": [
+    "Salbutamol",
+    "Salbutamol",
+    "salbutamol"
+  ],
+  "sene": [
+    "Sene",
+    "Sene",
+    "sene"
+  ],
+  "silibinina": [
+    "Silibinina",
+    "Silibinin",
+    "silibinina"
+  ],
+  "solucao-de-hartmann": [
+    "Solução de Hartmann",
+    "Hartmann's solution",
+    "La solución de Hartmann."
+  ],
+  "solucao-de-lugol": [
+    "Solução de Lugol",
+    "Lugol's solution",
+    "La solución de Lugol"
+  ],
+  "solucoes-de-aminoacidos": [
+    "Soluções de aminoácidos",
+    "Amino acid solutions",
+    "Soluciones de aminoácidos"
+  ],
+  "sugamadex": [
+    "Sugamadex",
+    "Sugammadex",
+    "Sugammadex"
+  ],
+  "sulfato-de-magnesio": [
+    "Sulfato de magnésio",
+    "magnesium sulfate",
+    "sulfato de magnesio"
+  ],
+  "suxametonio-succinilcolina": [
+    "Suxametónio (succinilcolina)",
+    "Suxamethonium (succinylcholine)",
+    "Suxametonio (succinilcolina)"
+  ],
+  "tacrolimus": [
+    "Tacrolímus",
+    "Tacrolimus",
+    "tacrolimús"
+  ],
+  "teicoplanina": [
+    "Teicoplanina",
+    "Teicoplanin",
+    "teicoplanina"
+  ],
+  "tenecteplase": [
+    "Tenecteplase",
+    "Tenecteplase",
+    "tenecteplasa"
+  ],
+  "terbutalina": [
+    "Terbutalina",
+    "Terbutaline",
+    "terbutalina"
+  ],
+  "terlipressina": [
+    "Terlipressina",
+    "Terlipressin",
+    "terlipresina"
+  ],
+  "tiamazol-metimazol": [
+    "Tiamazol (metimazol)",
+    "Thiamazole (methimazole)",
+    "Tiamazol (metimazol)"
+  ],
+  "tiamina": [
+    "Tiamina",
+    "Thiamine",
+    "tiamina"
+  ],
+  "ticagrelor": [
+    "Ticagrelor",
+    "Ticagrelor",
+    "ticagrelor"
+  ],
+  "tigeciclina": [
+    "Tigeciclina",
+    "Tigecycline",
+    "tigeciclina"
+  ],
+  "tinzaparina": [
+    "Tinzaparina",
+    "Tinzaparin",
+    "tinzaparina"
+  ],
+  "tiopental": [
+    "Tiopental",
+    "Thiopental",
+    "tiopental"
+  ],
+  "tiossulfato-de-sodio": [
+    "Tiossulfato de sódio",
+    "Sodium thiosulfate",
+    "tiosulfato de sodio"
+  ],
+  "tobramicina": [
+    "Tobramicina",
+    "Tobramycin",
+    "tobramicina"
+  ],
+  "torasemida": [
+    "Torasemida",
+    "Torasemide",
+    "torasemida"
+  ],
+  "trimetoprim-sulfametoxazol": [
+    "Trimetoprim/sulfametoxazol",
+    "Trimethoprim/sulfamethoxazole",
+    "Trimetoprim/sulfametoxazol"
+  ],
+  "ureia-oral": [
+    "Ureia oral",
+    "Oral urea",
+    "urea oral"
+  ],
+  "valaciclovir": [
+    "Valaciclovir",
+    "Valacyclovir",
+    "valaciclovir"
+  ],
+  "valganciclovir": [
+    "Valganciclovir",
+    "Valganciclovir",
+    "valganciclovir"
+  ],
+  "valproato-de-sodio": [
+    "Valproato de sódio",
+    "Sodium valproate",
+    "Valproato de sodio"
+  ],
+  "vancomicina": [
+    "Vancomicina",
+    "Vancomycin",
+    "vancomicina"
+  ],
+  "vancomicina-oral-enterica": [
+    "Vancomicina oral/entérica",
+    "Oral/enteric vancomycin",
+    "Vancomicina oral/entérica"
+  ],
+  "varfarina": [
+    "Varfarina",
+    "Warfarin",
+    "warfarina"
+  ],
+  "vasopressina": [
+    "Vasopressina",
+    "Vasopressin",
+    "vasopresina"
+  ],
+  "verapamilo": [
+    "Verapamilo",
+    "Verapamil",
+    "verapamilo"
+  ],
+  "vitamina-k": [
+    "Vitamina K",
+    "Vitamin K",
+    "vitamina k"
+  ],
+  "voriconazol": [
+    "Voriconazol",
+    "Voriconazole",
+    "Voriconazol"
+  ],
+  "zanamivir": [
+    "Zanamivir",
+    "Zanamivir",
+    "zanamivir"
+  ],
+  "abacavir": [
+    "Abacavir",
+    "Abacavir",
+    "abacavir"
+  ],
+  "abciximab": [
+    "Abciximab",
+    "Abciximab",
+    "abciximab"
+  ],
+  "acido-aminocaproico": [
+    "Ácido aminocapróico",
+    "Aminocaproic acid",
+    "ácido aminocaproico"
+  ],
+  "acido-folinico": [
+    "Ácido folínico",
+    "Folinic acid",
+    "ácido folínico"
+  ],
+  "albendazol": [
+    "Albendazol",
+    "Albendazole",
+    "Albendazol"
+  ],
+  "alfentanilo": [
+    "Alfentanilo",
+    "Alfentanil",
+    "Alfentanilo"
+  ],
+  "ambrisentano": [
+    "Ambrisentano",
+    "Ambrisentano",
+    "Ambrisentano"
+  ],
+  "amilorida": [
+    "Amilorida",
+    "Amiloride",
+    "amilorida"
+  ],
+  "aminofilina": [
+    "Aminofilina",
+    "Aminophylline",
+    "aminofilina"
+  ],
+  "anakinra": [
+    "Anakinra",
+    "Anakinra",
+    "anakinra"
+  ],
+  "angiotensina-ii": [
+    "Angiotensina II",
+    "Angiotensin II",
+    "Angiotensina II"
+  ],
+  "antitoxina-botulinica": [
+    "Antitoxina botulínica",
+    "Botulinum antitoxin",
+    "antitoxina botulínica"
+  ],
+  "antiveneno-especifico-regional": [
+    "Antiveneno específico regional",
+    "Regional specific antivenom",
+    "Antiveneno específico regional"
+  ],
+  "antiveneno-polivalente": [
+    "Antiveneno polivalente",
+    "Multipurpose antivenin",
+    "Antiveneno multiusos"
+  ],
+  "aripiprazol": [
+    "Aripiprazol",
+    "Aripiprazole",
+    "Aripiprazol"
+  ],
+  "artemeter-lumefantrina": [
+    "Arteméter/lumefantrina",
+    "Artemether/lumefantrine",
+    "Arteméter/lumefantrina"
+  ],
+  "atosibano": [
+    "Atosibano",
+    "Atosiban",
+    "Atosiban"
+  ],
+  "atovaquona-proguanil": [
+    "Atovaquona/proguanil",
+    "Atovaquone/proguanil",
+    "Atovacuona/proguanil"
+  ],
+  "azatioprina": [
+    "Azatioprina",
+    "Azathioprine",
+    "azatioprina"
+  ],
+  "aztreonam-avibactam": [
+    "Aztreonam/avibactam",
+    "Aztreonam/avibactam",
+    "Aztreonam/avibactam"
+  ],
+  "azul-da-prussia": [
+    "Azul da Prússia",
+    "Prussian blue",
+    "azul de Prusia"
+  ],
+  "baloxavir-marboxil": [
+    "Baloxavir marboxil",
+    "Baloxavir marboxil",
+    "Baloxavir marboxil"
+  ],
+  "basiliximab": [
+    "Basiliximab",
+    "Basiliximab",
+    "Basiliximab"
+  ],
+  "betametasona": [
+    "Betametasona",
+    "Betamethasone",
+    "Betametasona"
+  ],
+  "bezlotoxumab": [
+    "Bezlotoxumab",
+    "Bezlotoxumab",
+    "Bezlotoxumab"
+  ],
+  "bictegravir": [
+    "Bictegravir",
+    "Bictegravir",
+    "bictegravir"
+  ],
+  "bosentano": [
+    "Bosentano",
+    "Bosentan",
+    "bosentán"
+  ],
+  "brivaracetam": [
+    "Brivaracetam",
+    "Brivaracetam",
+    "brivaracetam"
+  ],
+  "bupivacaina": [
+    "Bupivacaína",
+    "Bupivacaine",
+    "bupivacaína"
+  ],
+  "buprenorfina": [
+    "Buprenorfina",
+    "Buprenorphine",
+    "Buprenorfina"
+  ],
+  "carbamazepina": [
+    "Carbamazepina",
+    "Carbamazepine",
+    "Carbamazepina"
+  ],
+  "cefepima-enmetazobactam": [
+    "Cefepima/enmetazobactam",
+    "Cefepime/enmetazobactam",
+    "Cefepima/enmetazobactam"
+  ],
+  "cefoperazona-sulbactam": [
+    "Cefoperazona/sulbactam",
+    "Cefoperazone/sulbactam",
+    "Cefoperazona/sulbactam"
+  ],
+  "cetorolac": [
+    "Cetorolac",
+    "Ketorolac",
+    "ketorolaco"
+  ],
+  "ciclizina": [
+    "Ciclizina",
+    "Cyclizine",
+    "ciclizina"
+  ],
+  "ciclofosfamida": [
+    "Ciclofosfamida",
+    "Cyclophosphamide",
+    "ciclofosfamida"
+  ],
+  "cidofovir": [
+    "Cidofovir",
+    "Cidofovir",
+    "cidofovir"
+  ],
+  "clobazam": [
+    "Clobazam",
+    "Clobazam",
+    "Clobazam"
+  ],
+  "clonazepam": [
+    "Clonazepam",
+    "Clonazepam",
+    "clonazepam"
+  ],
+  "cloreto-de-sodio-hipertonico-nebulizado": [
+    "Cloreto de sódio hipertónico nebulizado",
+    "Nebulized hypertonic sodium chloride",
+    "Cloruro de sodio hipertónico nebulizado"
+  ],
+  "cobre": [
+    "Cobre",
+    "Copper",
+    "Cobre"
+  ],
+  "colchicina": [
+    "Colchicina",
+    "Colchicine",
+    "colchicina"
+  ],
+  "complexo-lipidico-de-anfotericina-b": [
+    "Complexo lipídico de anfotericina B",
+    "Amphotericin B lipid complex",
+    "Complejo lipídico de anfotericina B"
+  ],
+  "concentrado-de-complexo-protrombinico-activado": [
+    "Concentrado de complexo protrombínico activado",
+    "Activated prothrombin complex concentrate",
+    "Concentrado de complejo de protrombina activado"
+  ],
+  "concentrado-de-factor-von-willebrand": [
+    "Concentrado de factor von Willebrand",
+    "von Willebrand factor concentrate",
+    "Concentrado de factor von Willebrand"
+  ],
+  "conivaptano": [
+    "Conivaptano",
+    "Conivaptan",
+    "Conivaptán"
+  ],
+  "cromio": [
+    "Crómio",
+    "Chromium",
+    "cromo"
+  ],
+  "dalbavancina": [
+    "Dalbavancina",
+    "Dalbavancin",
+    "Dalbavancin"
+  ],
+  "denosumab": [
+    "Denosumab",
+    "Denosumab",
+    "Denosumab"
+  ],
+  "dexketoprofeno": [
+    "Dexketoprofeno",
+    "Dexketoprofen",
+    "dexketoprofeno"
+  ],
+  "diclofenac": [
+    "Diclofenac",
+    "Diclofenac",
+    "diclofenaco"
+  ],
+  "dimenidrinato": [
+    "Dimenidrinato",
+    "Dimenhydrinate",
+    "dimenhidrinato"
+  ],
+  "dimercaprol": [
+    "Dimercaprol",
+    "Dimercaprol",
+    "dimercaprol"
+  ],
+  "dolutegravir": [
+    "Dolutegravir",
+    "Dolutegravir",
+    "dolutegravir"
+  ],
+  "domperidona": [
+    "Domperidona",
+    "Domperidone",
+    "domperidona"
+  ],
+  "dornase-alfa": [
+    "Dornase alfa",
+    "Dornase alfa",
+    "Dornasa alfa"
+  ],
+  "droperidol": [
+    "Droperidol",
+    "Droperidol",
+    "droperidol"
+  ],
+  "eculizumab": [
+    "Eculizumab",
+    "Eculizumab",
+    "Eculizumab"
+  ],
+  "edetato-de-calcio-dissodico": [
+    "Edetato de cálcio dissódico",
+    "Calcium disodium edetate",
+    "Edetato disódico de calcio"
+  ],
+  "eltrombopag": [
+    "Eltrombopag",
+    "Eltrombopag",
+    "eltrombopag"
+  ],
+  "emtricitabina": [
+    "Emtricitabina",
+    "Emtricitabine",
+    "Emtricitabina"
+  ],
+  "enalaprilato": [
+    "Enalaprilato",
+    "Enalaprilat",
+    "Enalaprilato"
+  ],
+  "enoximona": [
+    "Enoximona",
+    "Enoximone",
+    "enoximona"
+  ],
+  "entecavir": [
+    "Entecavir",
+    "Entecavir",
+    "entecavir"
+  ],
+  "epoprostenol": [
+    "Epoprostenol",
+    "Epoprostenol",
+    "epoprostenol"
+  ],
+  "eptifibatida": [
+    "Eptifibatida",
+    "Eptifibatide",
+    "Eptifibatida"
+  ],
+  "eravaciclina": [
+    "Eravaciclina",
+    "Eravacycline",
+    "eravaciclina"
+  ],
+  "eslicarbazepina": [
+    "Eslicarbazepina",
+    "Eslicarbazepine",
+    "eslicarbazepina"
+  ],
+  "estreptomicina": [
+    "Estreptomicina",
+    "Streptomycin",
+    "estreptomicina"
+  ],
+  "etambutol": [
+    "Etambutol",
+    "Ethambutol",
+    "etambutol"
+  ],
+  "etoposido": [
+    "Etoposido",
+    "Etoposide",
+    "etopósido"
+  ],
+  "everolimus": [
+    "Everolímus",
+    "Everolimus",
+    "everolimus"
+  ],
+  "factor-ix": [
+    "Factor IX",
+    "Factor IX",
+    "Factor IX"
+  ],
+  "factor-viia-recombinante": [
+    "Factor VIIa recombinante",
+    "Recombinant Factor VIIa",
+    "Factor VIIa recombinante"
+  ],
+  "factor-viii": [
+    "Factor VIII",
+    "Factor VIII",
+    "Factor VIII"
+  ],
+  "factor-xiii": [
+    "Factor XIII",
+    "Factor XIII",
+    "Factor XIII"
+  ],
+  "famotidina": [
+    "Famotidina",
+    "Famotidine",
+    "famotidina"
+  ],
+  "febuxostat": [
+    "Febuxostat",
+    "Febuxostat",
+    "febuxostato"
+  ],
+  "fenoldopam": [
+    "Fenoldopam",
+    "Fenoldopam",
+    "fenoldopam"
+  ],
+  "fenoxibenzamina": [
+    "Fenoxibenzamina",
+    "Phenoxybenzamine",
+    "Fenoxibenzamina"
+  ],
+  "fentolamina": [
+    "Fentolamina",
+    "Phentolamine",
+    "fentolamina"
+  ],
+  "filgrastim": [
+    "Filgrastim",
+    "Filgrastim",
+    "filgrastim"
+  ],
+  "fisostigmina": [
+    "Fisostigmina",
+    "Physostigmine",
+    "fisostigmina"
+  ],
+  "flecainida": [
+    "Flecainida",
+    "Flecainide",
+    "flecainida"
+  ],
+  "gabapentina": [
+    "Gabapentina",
+    "Gabapentin",
+    "Gabapentina"
+  ],
+  "globulina-antitimocito": [
+    "Globulina antitimócito",
+    "Antithymocyte globulin",
+    "Globulina antitimocítica"
+  ],
+  "hidromorfona": [
+    "Hidromorfona",
+    "Hydromorphone",
+    "hidromorfona"
+  ],
+  "ibuprofeno": [
+    "Ibuprofeno",
+    "Ibuprofen",
+    "ibuprofeno"
+  ],
+  "ibutilida": [
+    "Ibutilida",
+    "Ibutilide",
+    "ibutilida"
+  ],
+  "iloprost": [
+    "Iloprost",
+    "Iloprost",
+    "iloprost"
+  ],
+  "imunoglobulina-anti-d": [
+    "Imunoglobulina anti-D",
+    "Anti-D immunoglobulin",
+    "Inmunoglobulina anti-D"
+  ],
+  "indapamida": [
+    "Indapamida",
+    "Indapamide",
+    "indapamida"
+  ],
+  "infliximab": [
+    "Infliximab",
+    "Infliximab",
+    "Infliximab"
+  ],
+  "isoflurano": [
+    "Isoflurano",
+    "Isoflurane",
+    "isoflurano"
+  ],
+  "isoniazida": [
+    "Isoniazida",
+    "Isoniazid",
+    "isoniazida"
+  ],
+  "itraconazol": [
+    "Itraconazol",
+    "Itraconazole",
+    "itraconazol"
+  ],
+  "l-ornitina-l-aspartato": [
+    "L-ornitina-L-aspartato",
+    "L-ornithine-L-aspartate",
+    "L-ornitina-L-aspartato"
+  ],
+  "lamivudina": [
+    "Lamivudina",
+    "Lamivudine",
+    "Lamivudina"
+  ],
+  "lamotrigina": [
+    "Lamotrigina",
+    "Lamotrigine",
+    "lamotrigina"
+  ],
+  "letermovir": [
+    "Letermovir",
+    "Letermovir",
+    "Letermovir"
+  ],
+  "levobupivacaina": [
+    "Levobupivacaína",
+    "Levobupivacaine",
+    "Levobupivacaína"
+  ],
+  "levodopa-carbidopa": [
+    "Levodopa/carbidopa",
+    "Levodopa/carbidopa",
+    "Levodopa/carbidopa"
+  ],
+  "levosimendano": [
+    "Levosimendano",
+    "Levosimendan",
+    "Levosimendán"
+  ],
+  "levotiroxina": [
+    "Levotiroxina",
+    "Levothyroxine",
+    "levotiroxina"
+  ],
+  "lidocaina-intravenosa": [
+    "Lidocaína intravenosa",
+    "Intravenous lidocaine",
+    "Lidocaína intravenosa"
+  ],
+  "loperamida": [
+    "Loperamida",
+    "Loperamide",
+    "loperamida"
+  ],
+  "macitentano": [
+    "Macitentano",
+    "Macitentan",
+    "Macitentan"
+  ],
+  "manganes": [
+    "Manganês",
+    "Manganese",
+    "manganeso"
+  ],
+  "maribavir": [
+    "Maribavir",
+    "Maribavir",
+    "Maribavir"
+  ],
+  "mebendazol": [
+    "Mebendazol",
+    "Mebendazole",
+    "mebendazol"
+  ],
+  "melatonina": [
+    "Melatonina",
+    "Melatonin",
+    "melatonina"
+  ],
+  "metadona": [
+    "Metadona",
+    "Methadone",
+    "metadona"
+  ],
+  "metaraminol": [
+    "Metaraminol",
+    "Metaraminol",
+    "Metaraminol"
+  ],
+  "metilnaltrexona": [
+    "Metilnaltrexona",
+    "Methylnaltrexone",
+    "Metilnaltrexona"
+  ],
+  "metronidazol-oral-enterico": [
+    "Metronidazol oral/entérico",
+    "Oral/enteric metronidazole",
+    "Metronidazol oral/entérico"
+  ],
+  "mexiletina": [
+    "Mexiletina",
+    "Mexiletine",
+    "mexiletina"
+  ],
+  "micofenolato-de-mofetil": [
+    "Micofenolato de mofetil",
+    "Mycophenolate mofetil",
+    "Micofenolato de mofetilo"
+  ],
+  "mivacurio": [
+    "Mivacúrio",
+    "Mivacurium",
+    "mivacurio"
+  ],
+  "n-acetilcisteina-nebulizada": [
+    "N-acetilcisteína nebulizada",
+    "Nebulized N-acetylcysteine",
+    "N-acetilcisteína nebulizada"
+  ],
+  "nafcilina": [
+    "Nafcilina",
+    "Nafcillin",
+    "nafcilina"
+  ],
+  "naldemedina": [
+    "Naldemedina",
+    "Naldemedine",
+    "Naldemedina"
+  ],
+  "naloxegol": [
+    "Naloxegol",
+    "Naloxegol",
+    "naloxegol"
+  ],
+  "nefopam": [
+    "Nefopam",
+    "Nefopam",
+    "Nefopam"
+  ],
+  "nicardipina-intra-arterial": [
+    "Nicardipina intra-arterial",
+    "Intra-arterial nicardipine",
+    "Nicardipina intraarterial"
+  ],
+  "omadaciclina": [
+    "Omadaciclina",
+    "Omadacycline",
+    "Omadaciclina"
+  ],
+  "oritavancina": [
+    "Oritavancina",
+    "Oritavancin",
+    "oritavancina"
+  ],
+  "oxacilina": [
+    "Oxacilina",
+    "Oxacillin",
+    "oxacilina"
+  ],
+  "oxcarbazepina": [
+    "Oxcarbazepina",
+    "Oxcarbazepine",
+    "oxcarbazepina"
+  ],
+  "oxicodona": [
+    "Oxicodona",
+    "Oxycodone",
+    "oxicodona"
+  ],
+  "pancuronio": [
+    "Pancurónio",
+    "Pancuronium",
+    "pancuronio"
+  ],
+  "paromomicina": [
+    "Paromomicina",
+    "Paromomycin",
+    "paromomicina"
+  ],
+  "penicilamina": [
+    "Penicilamina",
+    "Penicillamine",
+    "penicilamina"
+  ],
+  "pentobarbital": [
+    "Pentobarbital",
+    "Pentobarbital",
+    "pentobarbital"
+  ],
+  "peramivir": [
+    "Peramivir",
+    "Peramivir",
+    "Peramivir"
+  ],
+  "petidina-meperidina": [
+    "Petidina (meperidina)",
+    "Pethidine (meperidine)",
+    "Petidina (meperidina)"
+  ],
+  "pirazinamida": [
+    "Pirazinamida",
+    "Pyrazinamide",
+    "Pirazinamida"
+  ],
+  "pirimetamina": [
+    "Pirimetamina",
+    "Pyrimethamine",
+    "Pirimetamina"
+  ],
+  "plazomicina": [
+    "Plazomicina",
+    "Plazomicin",
+    "Plazomicina"
+  ],
+  "poliestireno-sulfonato-de-calcio": [
+    "Poliestireno sulfonato de cálcio",
+    "calcium polystyrene sulfonate",
+    "sulfonato de poliestireno cálcico"
+  ],
+  "poliestireno-sulfonato-de-sodio": [
+    "Poliestireno sulfonato de sódio",
+    "Sodium polystyrene sulfonate",
+    "Poliestireno sulfonato de sodio"
+  ],
+  "praziquantel": [
+    "Praziquantel",
+    "Praziquantel",
+    "prazicuantel"
+  ],
+  "pregabalina": [
+    "Pregabalina",
+    "Pregabalin",
+    "Pregabalina"
+  ],
+  "primaquina": [
+    "Primaquina",
+    "Primaquine",
+    "primaquina"
+  ],
+  "proclorperazina": [
+    "Proclorperazina",
+    "Prochlorperazine",
+    "Proclorperazina"
+  ],
+  "propafenona": [
+    "Propafenona",
+    "Propafenone",
+    "propafenona"
+  ],
+  "prucaloprida": [
+    "Prucaloprida",
+    "Prucalopride",
+    "Prucaloprida"
+  ],
+  "racecadotril": [
+    "Racecadotril",
+    "Racecadotril",
+    "racecadotril"
+  ],
+  "raltegravir": [
+    "Raltegravir",
+    "Raltegravir",
+    "raltegravir"
+  ],
+  "ramelteona": [
+    "Ramelteona",
+    "Ramelteona",
+    "Ramelteona"
+  ],
+  "ravulizumab": [
+    "Ravulizumab",
+    "Ravulizumab",
+    "Ravulizumab"
+  ],
+  "reteplase": [
+    "Reteplase",
+    "Reteplase",
+    "reteplasa"
+  ],
+  "rezafungina": [
+    "Rezafungina",
+    "Rezafungin",
+    "Rezafungina"
+  ],
+  "ribavirina": [
+    "Ribavirina",
+    "Ribavirin",
+    "ribavirina"
+  ],
+  "rifabutina": [
+    "Rifabutina",
+    "Rifabutin",
+    "Rifabutina"
+  ],
+  "rifapentina": [
+    "Rifapentina",
+    "Rifapentine",
+    "Rifapentina"
+  ],
+  "risperidona": [
+    "Risperidona",
+    "Risperidone",
+    "risperidona"
+  ],
+  "romiplostim": [
+    "Romiplostim",
+    "Romiplostim",
+    "romiplostim"
+  ],
+  "ropivacaina": [
+    "Ropivacaína",
+    "Ropivacaine",
+    "ropivacaína"
+  ],
+  "selenio": [
+    "Selénio",
+    "Selenium",
+    "selenio"
+  ],
+  "sevoflurano": [
+    "Sevoflurano",
+    "Sevoflurane",
+    "sevoflurano"
+  ],
+  "sildenafil": [
+    "Sildenafil",
+    "Sildenafil",
+    "Sildenafilo"
+  ],
+  "sirolimus": [
+    "Sirolímus",
+    "Sirolimus",
+    "Sirolimus"
+  ],
+  "sotalol": [
+    "Sotalol",
+    "Sotalol",
+    "sotalol"
+  ],
+  "succimero": [
+    "Succímero",
+    "Succimer",
+    "succímero"
+  ],
+  "sucralfato": [
+    "Sucralfato",
+    "Sucralfate",
+    "sucralfato"
+  ],
+  "sufentanilo": [
+    "Sufentanilo",
+    "Sufentanil",
+    "Sufentanilo"
+  ],
+  "sulbactam-durlobactam": [
+    "Sulbactam/durlobactam",
+    "Sulbactam/durlobactam",
+    "Sulbactam/durlobactam"
+  ],
+  "sulfadiazina": [
+    "Sulfadiazina",
+    "Sulfadiazine",
+    "Sulfadiazina"
+  ],
+  "tadalafil": [
+    "Tadalafil",
+    "Tadalafil",
+    "Tadalafilo"
+  ],
+  "tedizolida": [
+    "Tedizolida",
+    "Tedizolid",
+    "tedizolid"
+  ],
+  "telavancina": [
+    "Telavancina",
+    "Telavancin",
+    "telavancina"
+  ],
+  "temocilina": [
+    "Temocilina",
+    "Temocillin",
+    "temocilina"
+  ],
+  "tenofovir-alafenamida": [
+    "Tenofovir alafenamida",
+    "Tenofovir alafenamide",
+    "Tenofovir alafenamida"
+  ],
+  "tenofovir-disoproxil-fumarato": [
+    "Tenofovir disoproxil fumarato",
+    "Tenofovir disoproxil fumarate",
+    "Fumarato de tenofovir disoproxilo"
+  ],
+  "teofilina": [
+    "Teofilina",
+    "Theophylline",
+    "teofilina"
+  ],
+  "tinidazol": [
+    "Tinidazol",
+    "Tinidazole",
+    "tinidazol"
+  ],
+  "tiotropio": [
+    "Tiotrópio",
+    "Tiotropium",
+    "tiotropio"
+  ],
+  "tirofibano": [
+    "Tirofibano",
+    "Tirofiban",
+    "Tirofibán"
+  ],
+  "tocilizumab": [
+    "Tocilizumab",
+    "Tocilizumab",
+    "tocilizumab"
+  ],
+  "tolvaptano": [
+    "Tolvaptano",
+    "Tolvaptan",
+    "Tolvaptán"
+  ],
+  "topiramato": [
+    "Topiramato",
+    "Topiramate",
+    "topiramato"
+  ],
+  "trazodona": [
+    "Trazodona",
+    "Trazodone",
+    "trazodona"
+  ],
+  "treprostinil": [
+    "Treprostinil",
+    "Treprostinil",
+    "treprostinilo"
+  ],
+  "triamtereno": [
+    "Triamtereno",
+    "Triamterene",
+    "triamtereno"
+  ],
+  "trimetoprim": [
+    "Trimetoprim",
+    "Trimethoprim",
+    "trimetoprima"
+  ],
+  "trometamol-tham": [
+    "Trometamol (THAM)",
+    "Trometamol (THAM)",
+    "Trometamol (THAM)"
+  ],
+  "urapidil": [
+    "Urapidil",
+    "Urapidil",
+    "urapidil"
+  ],
+  "uroquinase": [
+    "Uroquinase",
+    "Urokinase",
+    "Uroquinasa"
+  ],
+  "vecuronio": [
+    "Vecurónio",
+    "Vecuronium",
+    "vecuronio"
+  ],
+  "vernakalant": [
+    "Vernakalant",
+    "Vernakalant",
+    "Vernakalant"
+  ],
+  "vitamina-a": [
+    "Vitamina A",
+    "Vitamin A",
+    "vitamina a"
+  ],
+  "vitamina-d": [
+    "Vitamina D",
+    "Vitamin D",
+    "vitamina d"
+  ],
+  "vitamina-e": [
+    "Vitamina E",
+    "Vitamin E",
+    "vitamina e"
+  ],
+  "zidovudina": [
+    "Zidovudina",
+    "Zidovudine",
+    "zidovudina"
+  ],
+  "zinco": [
+    "Zinco",
+    "Zinc",
+    "zinc"
+  ],
+  "ziprasidona": [
+    "Ziprasidona",
+    "Ziprasidone",
+    "ziprasidona"
+  ],
+  "zonisamida": [
+    "Zonisamida",
+    "Zonisamide",
+    "Zonisamida"
+  ],
+  "abatacept": [
+    "Abatacept",
+    "Abatacept",
+    "abatacept"
+  ],
+  "acido-etacrinico": [
+    "Ácido etacrínico",
+    "Ethacrynic acid",
+    "ácido etacrínico"
+  ],
+  "acido-para-aminossalicilico": [
+    "Ácido para-aminossalicílico",
+    "Para-aminosalicylic acid",
+    "Ácido paraaminosalicílico"
+  ],
+  "antimoniato-de-meglumina": [
+    "Antimoniato de meglumina",
+    "meglumine antimoniate",
+    "antimoniato de meglumina"
+  ],
+  "atazanavir": [
+    "Atazanavir",
+    "Atazanavir",
+    "Atazanavir"
+  ],
+  "bedaquilina": [
+    "Bedaquilina",
+    "Bedaquiline",
+    "bedaquilina"
+  ],
+  "benznidazol": [
+    "Benznidazol",
+    "Benznidazole",
+    "Benznidazol"
+  ],
+  "brincidofovir": [
+    "Brincidofovir",
+    "Brincidofovir",
+    "Brincidofovir"
+  ],
+  "cenobamato": [
+    "Cenobamato",
+    "Cenobamate",
+    "Cenobamato"
+  ],
+  "cicloserina": [
+    "Cicloserina",
+    "Cycloserine",
+    "cicloserina"
+  ],
+  "clofazimina": [
+    "Clofazimina",
+    "Clofazimine",
+    "clofazimina"
+  ],
+  "cobicistato": [
+    "Cobicistato",
+    "Cobicistat",
+    "cobicistat"
+  ],
+  "darunavir": [
+    "Darunavir",
+    "Darunavir",
+    "Darunavir"
+  ],
+  "delafloxacina": [
+    "Delafloxacina",
+    "Delafloxacin",
+    "delafloxacina"
+  ],
+  "delamanid": [
+    "Delamanid",
+    "Delamanid",
+    "Delamanid"
+  ],
+  "dextrano": [
+    "Dextrano",
+    "Dextran",
+    "dextrano"
+  ],
+  "doravirina": [
+    "Doravirina",
+    "Doravirine",
+    "Doravirina"
+  ],
+  "doripenem": [
+    "Doripenem",
+    "Doripenem",
+    "doripenem"
+  ],
+  "efavirenz": [
+    "Efavirenz",
+    "Efavirenz",
+    "Efavirenz"
+  ],
+  "eflornitina": [
+    "Eflornitina",
+    "Eflornithine",
+    "eflornitina"
+  ],
+  "epoetina-alfa": [
+    "Epoetina alfa",
+    "Epoetin alfa",
+    "Epoetina alfa"
+  ],
+  "espiramicina": [
+    "Espiramicina",
+    "Spiramycin",
+    "Espiramicina"
+  ],
+  "etionamida": [
+    "Etionamida",
+    "Ethionamide",
+    "Etionamida"
+  ],
+  "etossuximida": [
+    "Etossuximida",
+    "Ethosuximide",
+    "Etosuximida"
+  ],
+  "felbamato": [
+    "Felbamato",
+    "Felbamate",
+    "Felbamato"
+  ],
+  "ferro-intravenoso": [
+    "Ferro intravenoso",
+    "Intravenous iron",
+    "Hierro intravenoso"
+  ],
+  "gelatina-modificada": [
+    "Gelatina modificada",
+    "Modified gelatin",
+    "gelatina modificada"
+  ],
+  "glutamina": [
+    "Glutamina",
+    "Glutamine",
+    "glutamina"
+  ],
+  "hidroxietilamido": [
+    "Hidroxietilamido",
+    "Hydroxyethyl starch",
+    "Almidón hidroxietilo"
+  ],
+  "lefamulina": [
+    "Lefamulina",
+    "Lefamulin",
+    "lefamulina"
+  ],
+  "miltefosina": [
+    "Miltefosina",
+    "Miltefosine",
+    "Miltefosina"
+  ],
+  "molnupiravir": [
+    "Molnupiravir",
+    "Molnupiravir",
+    "molnupiravir"
+  ],
+  "nifurtimox": [
+    "Nifurtimox",
+    "Nifurtimox",
+    "Nifurtimox"
+  ],
+  "nistatina": [
+    "Nistatina",
+    "Nystatin",
+    "Nistatina"
+  ],
+  "ornidazol": [
+    "Ornidazol",
+    "Ornidazole",
+    "ornidazol"
+  ],
+  "pentetato-de-calcio-trissodico": [
+    "Pentetato de cálcio trissódico",
+    "Trisodium Calcium Pentetate",
+    "Pentetato de calcio trisódico"
+  ],
+  "pentetato-de-zinco-trissodico": [
+    "Pentetato de zinco trissódico",
+    "Trisodium Zinc Pentetate",
+    "Pentetato de zinc trisódico"
+  ],
+  "perampanel": [
+    "Perampanel",
+    "Perampanel",
+    "Perampanel"
+  ],
+  "pretomanid": [
+    "Pretomanid",
+    "Pretomanid",
+    "pretomanida"
+  ],
+  "primidona": [
+    "Primidona",
+    "Primidone",
+    "Primidona"
+  ],
+  "quinupristina-dalfopristina": [
+    "Quinupristina/dalfopristina",
+    "Quinupristin/dalfopristin",
+    "Quinupristina/dalfopristina"
+  ],
+  "rilpivirina": [
+    "Rilpivirina",
+    "Rilpivirine",
+    "rilpivirina"
+  ],
+  "riociguat": [
+    "Riociguat",
+    "Riociguat",
+    "Riociguat"
+  ],
+  "ritonavir": [
+    "Ritonavir",
+    "Ritonavir",
+    "ritonavir"
+  ],
+  "rufinamida": [
+    "Rufinamida",
+    "Rufinamide",
+    "Rufinamida"
+  ],
+  "stiripentol": [
+    "Stiripentol",
+    "Stiripentol",
+    "estiripentol"
+  ],
+  "suramina": [
+    "Suramina",
+    "Suramin",
+    "suramina"
+  ],
+  "tecovirimat": [
+    "Tecovirimat",
+    "Tecovirimat",
+    "Tecovirimat"
+  ]
+}

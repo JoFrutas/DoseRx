@@ -5726,5 +5726,13 @@
     "Fármaco / produto": "L-carnitina",
     "Prioridade": "P3",
     "Notas de âmbito": "Não incluir como terapêutica rotineira sem indicação específica."
+  },
+  {
+    "Código": "AB",
+    "Categoria": "Antibióticos",
+    "Subcategoria": "Sulbactam com inibidor de beta-lactamases",
+    "Fármaco / produto": "Sulbactam/durlobactam",
+    "Prioridade": "P2",
+    "Notas de âmbito": null
   }
 ]

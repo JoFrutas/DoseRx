@@ -1,3 +1,4 @@
+import limits from './limits.json' with { type: 'json' }
 import type { DoseAdjustment, Drug, PrescriptionExample } from '../types/drug'
 import type { PlaceholderDrugSeed } from './drugBuilders'
 import reviewedNotesSource from './sources/reviewed-clinical-notes.json' with { type: 'json' }
@@ -17,10 +18,6 @@ interface ReviewedNotesSource {
 }
 
 const reviewedNotes = reviewedNotesSource as ReviewedNotesSource
-const mappedCatalogIds = new Set(
-  reviewedNotes.notes.flatMap((note) => note.catalogIds),
-)
-
 const catalogDose = (context: string, recommendation: string): DoseAdjustment => ({
   context,
   recommendation,
@@ -82,10 +79,8 @@ export function createCatalogReviewedDrug(seed: PlaceholderDrugSeed): Drug {
     validationStatus: 'catalog-only',
     confidence: 'unvalidated',
     reviewNotes: [
+      ...limits.filter(row => row.id === seed.id).map(row => row.why[0]),
       'Âmbito de catálogo apenas: nome, classe, prioridade e categorias.',
-      mappedCatalogIds.has(seed.id)
-        ? 'Existia uma nota clínica interna para esta entrada, mas foi excluída por não ter referências externas específicas.'
-        : 'Não existe conteúdo posológico nem bibliografia clínica específica nesta ficha.',
     ],
   }
 }

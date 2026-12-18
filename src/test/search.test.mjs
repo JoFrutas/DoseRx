@@ -14,15 +14,15 @@ import {
   sourceVerifiedDrugCount,
   structuredDrugCount,
 } from '../data/drugs.ts'
-import { normalizeSearchText, searchDrugs } from '../lib/search.ts'
+import { normalizeSearchText, searchDrugs, suggestNames } from '../lib/search.ts'
 import { parseRoute } from '../lib/routes.ts'
 import { filterByDoseAvailability, getDoseCompanion, hasDocumentedDose } from '../lib/doseAvailability.ts'
 
 describe('drug search', () => {
   it('filters actual dose content separately from evidence status', () => {
-    assert.equal(filterByDoseAvailability(drugs, 'with-dose').length, 166)
-    assert.equal(filterByDoseAvailability(drugs, 'catalog-only').length, 386)
-    assert.equal(filterByDoseAvailability(drugs, 'all').length, 552)
+    assert.equal(filterByDoseAvailability(drugs, 'with-dose').length, 518)
+    assert.equal(filterByDoseAvailability(drugs, 'catalog-only').length, 35)
+    assert.equal(filterByDoseAvailability(drugs, 'all').length, 553)
     assert.ok(filterByDoseAvailability(drugs, 'with-dose').every(hasDocumentedDose))
     const empty = { ...drugs.find(d => d.id === 'cefazolina'), usualAdultDose: [] }
     assert.equal(hasDocumentedDose(empty), false)
@@ -79,7 +79,7 @@ describe('drug search', () => {
   it('finds drugs through category search terms', () => {
     const results = searchDrugs(drugs, 'hemodialise', drugCategories)
     assert.ok(results.length > 0)
-    assert.ok(results.every((drug) => drug.categoryIds.includes('renal-dialysis')))
+    assert.ok(results.every((drug) => drug.categoryIds.includes('renal-dialysis') || drug.indications.some(t=>normalizeSearchText(t).includes('hemodialise'))))
   })
 
   it('finds drugs through catalog subcategories', () => {
@@ -110,16 +110,16 @@ describe('catalog integrity', () => {
     assert.ok(!JSON.stringify(sugammadex).includes('alternativa segura'))
   })
   it('contains the consolidated catalog and the documented review batch', () => {
-    assert.equal(catalogDrugCount, 552)
+    assert.equal(catalogDrugCount, 553)
     assert.equal(expandedClinicalSourceCount, 141)
     assert.equal(expandedClinicalMappedCatalogCount, 142)
     assert.equal(reviewedDrugCount, 21)
-    assert.equal(structuredDrugCount, 166)
+    assert.equal(structuredDrugCount, 518)
     assert.equal(sourceVerifiedDrugCount, 21)
     assert.equal(multiSourceValidatedDrugCount, 6)
-    assert.equal(sourceLinkedDrugCount, 145)
-    assert.equal(catalogOnlyDrugCount, 386)
-    assert.equal(clinicalMonographCount, 166)
+    assert.equal(sourceLinkedDrugCount, 497)
+    assert.equal(catalogOnlyDrugCount, 35)
+    assert.equal(clinicalMonographCount, 518)
   })
 
   it('uses unique drug IDs and known category IDs', () => {
@@ -215,8 +215,8 @@ describe('catalog integrity', () => {
         .map(([status, items]) => [status, items.length]),
     )
     assert.deepEqual(statusCounts, {
-      'catalog-only': 386,
-      'source-linked': 145,
+      'catalog-only': 35,
+      'source-linked': 497,
       validated: 6,
       'source-verified': 15,
     })
@@ -249,18 +249,34 @@ describe('catalog integrity', () => {
     assert.ok((amoxicillinClavulanate?.verification?.discrepancies.length ?? 0) > 0)
   })
 
-  it('does not promote internal drafts or catalog-only entries', () => {
-    const aspirin = drugs.find((drug) => drug.id === 'acido-acetilsalicilico')
-    assert.equal(aspirin?.validationStatus, 'catalog-only')
-    assert.equal(aspirin?.references.length, 0)
-    assert.equal(aspirin?.calculators?.length, 0)
-
-    const acenocoumarol = drugs.find((drug) => drug.id === 'acenocumarol')
-    assert.equal(acenocoumarol?.validationStatus, 'catalog-only')
-    assert.equal(acenocoumarol?.confidence, 'unvalidated')
-    assert.equal(acenocoumarol?.lastReviewedAt, null)
-    assert.equal(acenocoumarol?.references.length, 0)
-    assert.equal(acenocoumarol?.calculators?.length, 0)
+  it('keeps unsourced drafts outside the clinical catalogue', () => {
+    const pending = drugs.filter(d => d.validationStatus === 'catalog-only')
+    assert.ok(pending.length)
+    for (const drug of pending) {
+      assert.equal(drug.confidence, 'unvalidated')
+      assert.equal(drug.lastReviewedAt, null)
+      assert.equal(drug.references.length, 0)
+      assert.equal(drug.calculators?.length, 0)
+    }
+    for (const id of ['acenocumarol','acido-acetilsalicilico']) {
+      const drug = drugs.find(d => d.id === id)
+      if (drug.validationStatus === 'catalog-only') continue
+      assert.equal(drug.validationStatus, 'source-linked')
+      assert.ok(drug.references.some(r=>r.id==='review-'+id && r.url.startsWith('https://')))
+      assert.equal(drug.calculators?.length, 0)
+    }
+  })
+  it('recognises common spellings while keeping indication and dialysis regimens distinct', () => {
+    for (const query of ['ceftalozano','ceftolozane','ceftolozano/tazobactam','Zerbaxa','CEFTOLAZANO', 'ceftalozano + tazobactam']) {
+      const [d] = searchDrugs(drugs,query,drugCategories)
+      assert.equal(d.id,'ceftolozano-tazobactam',query)
+      assert.equal(d.usualAdultDose.length,3)
+      assert.match(d.usualAdultDose[0].recommendation,/2 g .*1 g IV/)
+      assert.match(d.renalAdjustment.intermittentHemodialysis.recommendation,/300 .*150 mg/)
+      assert.doesNotMatch(d.renalAdjustment.continuousKidneyReplacement.recommendation,/mg/)
+      assert.equal(d.references.length,2)
+      assert.equal(d.validationStatus,'source-linked')
+    }
   })
 
   it('keeps amoxicillin formulations and renal regimens separated', () => {
@@ -302,4 +318,14 @@ describe('catalog integrity', () => {
       !item.recommendation.includes('1,2 g IV 6/6h')
     )))
   })
+})
+
+it('keeps typo suggestions separate and ignores numeric or short queries',()=>{
+  assert.equal(searchDrugs(drugs,'meropennem',drugCategories).length,0)
+  assert.ok(suggestNames(drugs,'meropennem').some(d=>d.id==='meropenem'))
+  for (const q of ['KCl','NaCl 23','insulina 20','adren',''])assert.deepEqual(suggestNames(drugs,q),[])
+  const [x]=searchDrugs(drugs,'Xacduro',drugCategories)
+  assert.equal(x.id,'sulbactam-durlobactam')
+  assert.match(x.renalAdjustment.summary,/≥130/)
+  assert.equal(searchDrugs(drugs,'Proveblue',drugCategories)[0].id,'azul-de-metileno')
 })

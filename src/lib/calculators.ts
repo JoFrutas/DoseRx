@@ -140,6 +140,12 @@ export function calculateInfusionRate(input: InfusionRateInput): number {
 
 export function calculateDefinedInfusionRate(definition: InfusionRateCalculatorDefinition, input: InfusionRateInput): number {
   if (input.doseRateUnit !== definition.doseRateUnit) throw new Error('A unidade deve corresponder à definição da calculadora.')
+  if (definition.preparation.amountUnit !== input.preparationAmountUnit) throw new Error('Unidade de preparação incompatível.')
+  // Only the standard scenario described by the linked KCl label, not a universal ICU limit.
+  if (definition.id === 'potassium-infusion' &&
+    (input.preparationAmountUnit !== 'mEq' || input.preparationAmount * 1000 > 40 * input.preparationVolumeMl)) {
+    throw new Error('Concentração acima do limite documentado desta calculadora.')
+  }
   if (definition.maximumDoseRate !== undefined && input.doseRate > definition.maximumDoseRate) {
     throw new Error('Dose acima do limite documentado desta calculadora.')
   }

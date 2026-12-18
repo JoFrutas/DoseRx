@@ -703,7 +703,11 @@ export const catalogSeeds: PlaceholderDrugSeed[] = [
   {
     "id": "azul-de-metileno",
     "name": "Azul de metileno",
-    "aliases": [],
+    "aliases": [
+      "Proveblue",
+      "cloreto de metiltionínio",
+      "methylene blue"
+    ],
     "drugClass": "Vasoplegia refractária — adjuvantes",
     "priority": "P1",
     "subcategories": [
@@ -9027,6 +9031,26 @@ export const catalogSeeds: PlaceholderDrugSeed[] = [
     ],
     "indications": [
       "Utilização em UCI no contexto de opióides alternativos."
+    ],
+    "routes": [],
+    "scopeNotes": []
+  },
+  {
+    "id": "sulbactam-durlobactam",
+    "name": "Sulbactam/durlobactam",
+    "aliases": [
+      "Xacduro"
+    ],
+    "drugClass": "Sulbactam com inibidor de beta-lactamases",
+    "priority": "P2",
+    "subcategories": [
+      "Sulbactam com inibidor de beta-lactamases"
+    ],
+    "categoryIds": [
+      "antibiotics"
+    ],
+    "indications": [
+      "Utilização em UCI no contexto de sulbactam com inibidor de beta-lactamases."
     ],
     "routes": [],
     "scopeNotes": []

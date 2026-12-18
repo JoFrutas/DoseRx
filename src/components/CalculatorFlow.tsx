@@ -6,7 +6,7 @@ export type CalculatorMode = 'all' | 'questions'
 const COPY = {
   pt: {
     mode: 'Como quer preencher?', all: 'Formulário completo', questions: 'Modo de perguntas',
-    automatic: 'Preencha os campos: o resultado atualiza automaticamente.',
+    automatic: 'Preencha os campos e confirme a preparação quando solicitado.',
     guided: 'Uma pergunta de cada vez. Confirme também os valores pré-preenchidos. Todos os campos desta calculadora são necessários para o cálculo.',
     choose: 'Calculadora', question: 'Pergunta', of: 'de', required: 'Necessário para calcular',
     next: 'Confirmar e continuar', result: 'Ver resultado', previous: 'Anterior', edit: 'Editar respostas',
@@ -16,7 +16,7 @@ const COPY = {
   },
   en: {
     mode: 'How would you like to enter data?', all: 'Full form', questions: 'Question mode',
-    automatic: 'Enter the values: the result updates automatically.',
+    automatic: 'Enter values and confirm the preparation when prompted.',
     guided: 'One question at a time. Confirm the pre-filled values too. Every field in this calculator is required for the calculation.',
     choose: 'Calculator', question: 'Question', of: 'of', required: 'Required for the calculation',
     next: 'Confirm and continue', result: 'View result', previous: 'Previous', edit: 'Edit answers',
@@ -26,7 +26,7 @@ const COPY = {
   },
   es: {
     mode: '¿Cómo quiere introducir los datos?', all: 'Formulario completo', questions: 'Modo de preguntas',
-    automatic: 'Introduzca los valores: el resultado se actualiza automáticamente.',
+    automatic: 'Introduzca los datos y confirme la preparación cuando se solicite.',
     guided: 'Una pregunta a la vez. Confirme también los valores predefinidos. Todos los campos de esta calculadora son necesarios para el cálculo.',
     choose: 'Calculadora', question: 'Pregunta', of: 'de', required: 'Necesario para calcular',
     next: 'Confirmar y continuar', result: 'Ver resultado', previous: 'Anterior', edit: 'Editar respuestas',
@@ -56,10 +56,12 @@ interface CalculatorFlowProps {
   mode: CalculatorMode
   fields: CalculatorField[]
   children: ReactNode
+  confirmation?: string
 }
 
-export function CalculatorFlow({ mode, fields, children }: CalculatorFlowProps) {
+export function CalculatorFlow({ mode, fields, children, confirmation }: CalculatorFlowProps) {
   const t = useCalculatorFlowCopy()
+  const [confirmed, setConfirmed] = useState(false)
   const [step, setStep] = useState(0)
   const [complete, setComplete] = useState(false)
   const panel = useRef<HTMLDivElement>(null)
@@ -67,13 +69,14 @@ export function CalculatorFlow({ mode, fields, children }: CalculatorFlowProps) 
   const allValid = fields.every((field) => field.valid)
 
   function moveTo(next: number) {
+    setConfirmed(false)
     setStep(next)
     setComplete(false)
     requestAnimationFrame(() => panel.current?.querySelector<HTMLElement>('input, select')?.focus())
   }
 
   return (
-    <div className="calculator-flow" ref={panel}>
+    <div className="calculator-flow" ref={panel} onChangeCapture={e=>{ if ((e.target as HTMLInputElement).type!=='checkbox') setConfirmed(false) }}>
       {mode === 'all' ? (
         <div className="calculator-fields" onChange={() => setComplete(false)}>
           {fields.map((field) => <div className="calculator-flow__field" key={field.id}>
@@ -92,7 +95,7 @@ export function CalculatorFlow({ mode, fields, children }: CalculatorFlowProps) 
           if (current < fields.length - 1) moveTo(current + 1)
           else if (allValid) {
             setComplete(true)
-            requestAnimationFrame(() => panel.current?.querySelector<HTMLElement>('.calculator-flow__result')?.focus())
+            requestAnimationFrame(() => panel.current?.querySelector<HTMLElement>('.pump-confirm input, .calculator-flow__result')?.focus())
           } else moveTo(fields.findIndex((field) => !field.valid))
         }}>
           <p className="calculator-flow__progress" aria-live="polite">{t.question} {current + 1} {t.of} {fields.length} · {t.required}</p>
@@ -110,7 +113,8 @@ export function CalculatorFlow({ mode, fields, children }: CalculatorFlowProps) 
           </div>
         </form>
       )}
-      {(mode === 'all' || (complete && allValid)) && <div className="calculator-flow__result" tabIndex={-1}>{children}</div>}
+      {confirmation && allValid && (mode==='all'||complete) && <label className="pump-confirm"><input type="checkbox" checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/>{confirmation}</label>}
+      {(!confirmation || (confirmed && allValid)) && (mode === 'all' || (complete && allValid)) && <div className="calculator-flow__result" tabIndex={-1}>{children}</div>}
     </div>
   )
 }

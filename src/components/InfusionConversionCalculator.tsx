@@ -1,3 +1,4 @@
+import { usePumpLabels } from './PumpCheck'
 import { useState } from 'react'
 import type { DoseAmountUnit, DoseRateUnit, EvidenceReference, InfusionConversionCalculatorDefinition } from '../types/drug'
 import { calculatePrescriptionInfusionRate, formatCalculatorNumber, formatCalculatorUnit } from '../lib/calculators'
@@ -40,6 +41,7 @@ export function InfusionConversionCalculator({ mode, definition, references }: P
   const lang = language ?? 'pt'
   const t = copy[lang]
   const flow = useCalculatorFlowCopy()
+  const labels = usePumpLabels()
   const number = (value: number) => formatCalculatorNumber(value, lang)
   const unit = (value: DoseRateUnit | DoseAmountUnit) => formatCalculatorUnit(value, lang)
   const [doseUnit, setDoseUnit] = useState(definition.doseRateUnits[0])
@@ -65,7 +67,7 @@ export function InfusionConversionCalculator({ mode, definition, references }: P
       <p>{definition.description}</p>
       <p className="calculator-warning">{t.scope}</p>
     </header>
-    <CalculatorFlow mode={mode} fields={[
+    <CalculatorFlow confirmation={dose+' '+unit(doseUnit)+(requiresWeight?' · '+weight+' kg':'')+' · '+amount+' '+unit(amountUnit)+' / '+volume+' mL. '+labels[5]} mode={mode} fields={[
       { id: 'dose', valid: isPositiveInput(dose), error: flow.positive, input: <>
         <label><span>{t.doseUnit}</span>
           <select value={doseUnit} onChange={event => { setDoseUnit(event.target.value as DoseRateUnit); setDose('') }}>

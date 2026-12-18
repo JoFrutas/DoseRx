@@ -1,3 +1,4 @@
+import { decemberDrugs } from './december.ts'
 import type { Drug } from '../types/drug'
 import { infusionCalculationReference, prescriptionInfusionCalculator } from './infusionConversions.ts'
 import { catalogSeeds } from './catalog.generated.ts'
@@ -118,7 +119,7 @@ const expandedMappedDrugs: Drug[] = expandedClinicalDrugs
 const reviewedIds = new Set(reviewedDrugs.map((drug) => drug.id))
 const additionalStructuredDrugs = expandedMappedDrugs
   .filter((drug) => !reviewedIds.has(drug.id))
-const structuredDrugs = [...reviewedDrugs, ...additionalStructuredDrugs, ...targetedClinicalDrugs, ...additionalAdultDrugs]
+const structuredDrugs = [...reviewedDrugs, ...additionalStructuredDrugs, ...targetedClinicalDrugs, ...additionalAdultDrugs, ...decemberDrugs]
 const structuredDrugsWithVerification = structuredDrugs.map((drug) => {
   const verificationPatch = crossSourceVerificationByDrugId[drug.id]
   if (!verificationPatch) return drug

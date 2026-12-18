@@ -24,7 +24,7 @@ const constraints = {
 describe('additional adult monographs', () => {
   it('adds twelve distinct source-linked records without evidence promotion or clinical defaults', () => {
     assert.deepEqual(additionalAdultDrugs.map(d=>d.id).sort(), Object.keys(constraints).sort())
-    assert.equal(new Set(drugs.map(d=>d.id)).size, 552)
+    assert.equal(new Set(drugs.map(d=>d.id)).size, 553)
     for (const original of additionalAdultDrugs) {
       const d=drugs.find(d=>d.id===original.id)
       assert.equal(d.validationStatus,'source-linked')

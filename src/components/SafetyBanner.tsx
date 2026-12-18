@@ -26,12 +26,12 @@ export function SafetyBanner({
     ? ui.bannerLinkedMessage
     : status === 'catalog-only'
       ? ui.bannerCatalogMessage
-      : `${ui.bannerMixedMessage} ${sourceLinkedCount} ${ui.linkedCount}; ${catalogOnlyCount} ${ui.catalogOnlyCount}.`
+      : `${ui.bannerMixedMessage} ${sourceLinkedCount} ${ui.linkedCount} · ${catalogOnlyCount} ${ui.catalogOnlyCount}.`
 
   return (
     <aside
       className={`safety-banner${compact ? ' safety-banner--compact' : ''}`}
-      aria-label="Aviso de segurança clínica"
+      aria-label={title}
     >
       <span className="safety-banner__icon"><Icon name="shield" size={compact ? 18 : 22} /></span>
       <div>

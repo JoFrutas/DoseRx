@@ -1,3 +1,4 @@
+import { RecordTools } from '../components/Reading'
 import { ClinicalSection } from '../components/ClinicalSection'
 import { useCalculatorFlowCopy } from '../components/CalculatorFlow'
 import { DoseAdjustmentList } from '../components/DoseAdjustmentList'
@@ -11,12 +12,25 @@ import { categoryHref, drugHref, homeHref } from '../lib/routes'
 import { getDoseCompanion } from '../lib/doseAvailability'
 import { NotFoundPage } from './NotFoundPage'
 
+// These sources explain restrictions. They never qualify as a dosing recommendation.
+const restrictions:Record<string,string> = {
+  'trometamol-tham':'https://www.pfizermedical.com/tham/dosage-admin',
+  'insulina-glulisina':'https://www.medicines.org.uk/emc/product/8094/smpc',
+  'insulina-detemir':'https://www.ema.europa.eu/en/medicines/human/shortages/novonordisk-insulin-human-insulin-various-short-rapid-intermediate-mixed-long-acting-forms',
+  'bezlotoxumab':'https://www.ema.europa.eu/en/medicines/human/EPAR/zinplava',
+  'acido-para-aminossalicilico':'https://www.ema.europa.eu/en/medicines/human/EPAR/granupas',
+  'lidocaina-intravenosa':'https://pubmed.ncbi.nlm.nih.gov/33141959/',
+  'ribavirina':'https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=adf16e64-345f-469a-b987-3fbdd17e0ac2&type=pdf',
+  'concentrado-de-complexo-protrombinico':'https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab45/?report=objectonly',
+  'plasma-fresco-congelado':'https://www.nice.org.uk/guidance/ng24/chapter/recommendations',
+}
+
 interface DrugDetailPageProps {
   drugId: string
 }
 
 export function DrugDetailPage({ drugId }: DrugDetailPageProps) {
-  const { categories: localizedCategories, drugs, ui } = useI18n()
+  const { categories: localizedCategories, drugs, ui, language } = useI18n()
   const flow = useCalculatorFlowCopy()
   const drug = drugs.find((candidate) => candidate.id === drugId)
   if (!drug) return <NotFoundPage />
@@ -49,7 +63,7 @@ export function DrugDetailPage({ drugId }: DrugDetailPageProps) {
             <ValidationBadge status={drug.validationStatus} confidence={drug.confidence} />
           </div>
           <h1>{drug.name}</h1>
-          <p>{drug.drugClass}</p>
+          <p>{drug.references[0]?.id==='review-'+drug.id ? drug.indications[0] : drug.drugClass}</p>
           {drug.validationStatus !== 'catalog-only' && Boolean(drug.calculators?.length) && (
             <button className="primary-button calculator-shortcut" type="button" onClick={() => {
               const section = document.getElementById('drug-calculators')
@@ -68,8 +82,18 @@ export function DrugDetailPage({ drugId }: DrugDetailPageProps) {
         </a>
       </section>
 
+      <RecordTools drug={drug} />
       {drug.validationStatus === 'source-linked' && <SafetyBanner status="source-linked" />}
-      {drug.validationStatus === 'catalog-only' && <SafetyBanner status="catalog-only" />}
+      {drug.validationStatus === 'catalog-only' && <>
+        <SafetyBanner status="catalog-only" />
+        <p className="gap-reason"><strong>{ui.reviewNotes}</strong> {drug.reviewNotes[0]}{' '}
+          {restrictions[drug.id] && <a target="_blank" rel="noreferrer" href={restrictions[drug.id]}>{ui.openSource} ↗</a>}
+        </p>
+        <p className="dose-companion">
+          {{pt:'Sem posologia nesta ficha. Consulte o RCM português pela substância ativa e confirme a apresentação.',en:'No dosing here. Search the Portuguese SmPC database by active substance and check the formulation.',es:'Sin posología en esta ficha. Consulte la ficha técnica portuguesa por principio activo y confirme la presentación.'}[language??'pt']}{' '}
+          <a target="_blank" rel="noopener noreferrer" href="https://extranet.infarmed.pt/INFOMED-fo/">INFOMED · INFARMED</a>
+        </p>
+      </>}
       {doseCompanion && <p className="dose-companion">{ui.doseCompanion}{' '}
         <a href={drugHref(doseCompanion.id)}>{doseCompanion.name}</a>
       </p>}
@@ -90,7 +114,7 @@ export function DrugDetailPage({ drugId }: DrugDetailPageProps) {
           <section className="review-note">
             <strong>{ui.reviewNotes}</strong>
             <ul>
-              {drug.reviewNotes.map((note) => <li key={note}>{note}</li>)}
+              {drug.reviewNotes.slice(drug.validationStatus==='catalog-only'?1:0).map((note) => <li key={note}>{note}</li>)}
             </ul>
           </section>
           {drug.verification && (
@@ -122,7 +146,7 @@ export function DrugDetailPage({ drugId }: DrugDetailPageProps) {
             </ul>
           </ClinicalSection>
 
-          <ClinicalSection title={ui.doseTitle} eyebrow={ui.doseEyebrow}>
+          <ClinicalSection id="rx-dose" title={ui.doseTitle} eyebrow={ui.doseEyebrow}>
             <DoseAdjustmentList items={drug.usualAdultDose} references={drug.references} />
           </ClinicalSection>
 
@@ -149,7 +173,7 @@ export function DrugDetailPage({ drugId }: DrugDetailPageProps) {
             </ClinicalSection>
           )}
 
-          <ClinicalSection title={ui.renalTitle} eyebrow={ui.renalEyebrow} tone="renal">
+          <ClinicalSection id="rx-renal" title={ui.renalTitle} eyebrow={ui.renalEyebrow} tone="renal">
             <p className="section-summary">{drug.renalAdjustment.summary}</p>
             <DoseAdjustmentList items={drug.renalAdjustment.byKidneyFunction} references={drug.references} />
             {drug.renalAdjustment.intermittentHemodialysis && (
@@ -160,7 +184,7 @@ export function DrugDetailPage({ drugId }: DrugDetailPageProps) {
             )}
           </ClinicalSection>
 
-          <ClinicalSection title={ui.hepaticTitle} eyebrow={ui.hepaticEyebrow} tone="hepatic">
+          <ClinicalSection id="rx-hepatic" title={ui.hepaticTitle} eyebrow={ui.hepaticEyebrow} tone="hepatic">
             <p className="section-summary">{drug.hepaticAdjustment.summary}</p>
             <DoseAdjustmentList items={drug.hepaticAdjustment.bySeverity} references={drug.references} />
           </ClinicalSection>
@@ -171,7 +195,7 @@ export function DrugDetailPage({ drugId }: DrugDetailPageProps) {
             </ul>
           </ClinicalSection>
 
-          <ClinicalSection title={ui.safetyTitle} eyebrow={ui.safetyEyebrow} tone="warning">
+          <ClinicalSection id="rx-safety" title={ui.safetyTitle} eyebrow={ui.safetyEyebrow} tone="warning">
             <div className="two-column-list">
               <div><h3>{ui.contraindications}</h3><ul>{drug.contraindications.map((item) => <li key={item}>{item}</li>)}</ul></div>
               <div><h3>{ui.interactions}</h3><ul>{drug.interactions.map((item) => <li key={item}>{item}</li>)}</ul></div>
@@ -184,7 +208,7 @@ export function DrugDetailPage({ drugId }: DrugDetailPageProps) {
             </ul>
           </ClinicalSection>
 
-          <ClinicalSection title={ui.bibliographyTitle} eyebrow={ui.bibliographyEyebrow}>
+          <ClinicalSection id="rx-refs" title={ui.bibliographyTitle} eyebrow={ui.bibliographyEyebrow}>
             {drug.references.length > 0 ? (
               <ol className="reference-list">
                 {drug.references.map((reference) => (

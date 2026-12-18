@@ -1,3 +1,4 @@
+import { usePumpLabels } from './PumpCheck'
 import { useState } from 'react'
 import { calculateDefinedVolumeRate, formatCalculatorNumber as formatNumber } from '../lib/calculators'
 import type { EvidenceReference, VolumeTimeCalculatorDefinition } from '../types/drug'
@@ -14,10 +15,11 @@ interface VolumeTimeCalculatorProps {
 
 export function VolumeTimeCalculator({ mode, definition, references }: VolumeTimeCalculatorProps) {
   const { ui, language } = useI18n()
+  const labels = usePumpLabels()
   const flow = useCalculatorFlowCopy()
   const formatCalculatorNumber = (value: number) => formatNumber(value, language ?? 'pt')
-  const [volumeMl, setVolumeMl] = useState(String(definition.defaultVolumeMl))
-  const [durationMinutes, setDurationMinutes] = useState(String(definition.defaultDurationMinutes))
+  const [volumeMl, setVolumeMl] = useState('')
+  const [durationMinutes, setDurationMinutes] = useState('')
 
   let rateMlHour = null
   try {
@@ -39,7 +41,7 @@ export function VolumeTimeCalculator({ mode, definition, references }: VolumeTim
         <h3>{definition.title}</h3>
         <p>{definition.description}</p>
       </header>
-      <CalculatorFlow mode={mode} fields={[
+      <CalculatorFlow confirmation={volumeMl+' mL / '+durationMinutes+' min. '+labels[5]} mode={mode} fields={[
         { id: 'volume', valid: isPositiveInput(volumeMl), error: flow.positive, input: (
         <label>
           <span>{ui.finalVolume}</span>

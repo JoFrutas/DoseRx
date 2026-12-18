@@ -1,3 +1,4 @@
+import { zerbaxa } from './zerbaxa.ts'
 import type {
   DoseAdjustment,
   Drug,
@@ -5065,44 +5066,7 @@ export const expandedClinicalDrugs: ExpandedClinicalDrug[] = [
     reviewNotes: REVIEW_NOTES,
   },
 
-  {
-    id: 'ceftolozane-tazobactam',
-    name: 'Ceftolozano + tazobactam',
-    aliases: ['ceftolozane-tazobactam', 'zerbaxa'],
-    drugClass: 'Cefalosporina anti-Pseudomonas + inibidor de beta-lactamase',
-    categoryIds: ['antibiotics', 'sepsis', 'renal-dialysis'],
-    indications: [
-      'Infeções por Pseudomonas aeruginosa multirresistente',
-      'Pneumonia nosocomial (HAP/VAP)',
-      'Infeções intra-abdominais complicadas (com metronidazol) e ITU complicadas',
-    ],
-    routes: ['Intravenosa (perfusão 1h)'],
-    usualAdultDose: [
-      d('Adulto em Medicina Intensiva', 'ITU/intra-abdominal: 1,5 g (1 g/0,5 g) IV 8/8h. HAP/VAP: 3 g (2 g/1 g) IV 8/8h.', ['sanford', 'hapVap2016', 'infarmed']),
-    ],
-    prescriptionExamples: [
-      rx('VAP por Pseudomonas MDR', 'Ceftolozano/tazobactam 3 g IV 8/8h em perfusão de 1h; diluir em 100 mL NaCl 0,9%.', ['hapVap2016', 'sanford']),
-    ],
-    renalAdjustment: renal('Eliminação renal; ajuste marcado por TFG (doses HAP/VAP indicadas).', [
-      d('ClCr > 50 mL/min', 'Dose plena (1,5 g ou 3 g 8/8h).', ['infarmed']),
-      d('ClCr 30–50 mL/min', '750 mg 8/8h (ou 1,5 g 8/8h em HAP/VAP).', ['infarmed']),
-      d('ClCr 15–29 mL/min', '375 mg 8/8h (ou 750 mg 8/8h em HAP/VAP).', ['infarmed']),
-      d('ClCr < 15 mL/min ou HD', 'Carga 750 mg (ou 2,25 g HAP/VAP), depois 150 mg (ou 450 mg) 8/8h; dose após a sessão de HD.', ['infarmed', 'renalHandbook']),
-    ], ['Função renal (ajuste sensível a variações da TFG)'], {
-      intermittentHemodialysis: d('Hemodiálise intermitente', 'Dose de carga seguida de manutenção reduzida; administrar após a sessão.', ['infarmed']),
-      continuousKidneyReplacement: d('CRRT', 'Ajustar ao efluente; muitos protocolos mantêm doses próximas da plena em VAP.', ['renalHandbook']),
-    }),
-    hepaticAdjustment: hepatic('Sem ajuste específico na disfunção hepática.', [d('Disfunção hepática', 'Sem ajuste habitual.', ['infarmed'])], ['Sem monitorização hepática específica']),
-    therapeuticDrugMonitoring: ['TDM de beta-lactâmicos em centros selecionados.'],
-    contraindications: ['Hipersensibilidade a cefalosporinas ou tazobactam'],
-    interactions: ['Poucas interações significativas descritas'],
-    practicalNotes: ['Elevada atividade contra Pseudomonas MDR, incluindo estirpes resistentes a carbapenemos por perda de porinas.', 'Sem atividade contra produtores de carbapenemases (KPC/MBL) nem Acinetobacter.'],
-    references: refsFor(['sanford', 'hapVap2016', 'renalHandbook', 'infarmed']),
-    lastReviewedAt: REVIEW_DATE,
-    validationStatus: REVIEW,
-    confidence: 'moderate',
-    reviewNotes: REVIEW_NOTES,
-  },
+  zerbaxa,
 
   {
     id: 'ceftazidime-avibactam',
